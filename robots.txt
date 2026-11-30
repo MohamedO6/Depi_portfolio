@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamedo6.github.io/Depi_portfolio/sitemap.xml
