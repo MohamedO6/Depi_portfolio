@@ -1,13 +1,328 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="refresh" content="0;url=index.html#work" />
-    <meta name="robots" content="noindex" />
-    <title>Mohamed Tamer</title>
-  </head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/images/favicon.svg" type="image/x-icon" />
+    <title>Uniqeme - Personal Portfolio HTML Bootstrap Template</title>
+  <link href="assets/css/style.css" rel="stylesheet"></head>
   <body>
-    <p>Continue to <a href="index.html#work">Mohamed Tamer’s portfolio</a>.</p>
-  </body>
+    <!-- go to top -->
+    <button class="go-to-top">
+      <i class="ph-bold ph-arrow-up"></i>
+    </button>
+
+    <!-- loader -->
+    <div class="loader-wrapper">
+      <span class="loader"></span>
+    </div>
+
+      
+  <!-- Header -->
+    <nav class="navbar-top">
+  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-inline-flex">
+      <img src="./assets/images/logo.png" class="img-fluid" alt="" />
+    </a>
+    <div class="menu-wrapper">
+      <ul class="menu-list d-none d-lg-flex">
+        <li><a href="index.html" class="menu-link">Home</a></li>
+        <li><a href="about-me.html" class="menu-link">About Me</a></li>
+        <li class="submenu">
+          <button>What I Do<i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="services.html">Services</a></li>
+            <li><a class="menu-link dropdown-item" href="service-details.html">Service Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Portfolio <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
+            <li><a class="menu-link dropdown-item" href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </li>
+        <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+      </ul>
+    </div>
+    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
+  </div>
+  <div class="mobile-menu d-lg-none">
+    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+      <img src="./assets/images/logo.png" alt="" />
+      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
+    </div>
+    <ul class="menu-list" id="mobile-menu">
+      <li><a href="index.html" class="menu-link active">Home</a></li>
+      <li><a href="about-me.html" class="menu-link">About Me</a></li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
+        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="service-details.html">Service Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
+        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
+        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="blogs.html">Blog</a></li>
+            <li><a href="blog-details.html">Blog Details</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <main>
+      <!-- hero  -->
+      <section class="hero pt-120 pb-120">
+        <div class="hero-inner d-block">
+          <div class="container">
+            <div class="text-center">
+              <h1 class="fade_up_anim display-1 hero-name">
+                <span class="first">Creative</span>
+                <span class="last">Works</span> <br />
+              </h1>
+            </div>
+            <div data-delay=".2" class="fade_up_anim max-w-620 text-center">
+              <p class="fw-medium fs-5">Explore my engineering and software projects, from C++ games and data structures to sustainable agriculture and assistive technology.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- projects -->
+      <section class="projects pb-120">
+        <div class="container">
+          <div class="d-flex heading justify-content-between align-items-center gap-3">
+            <p class="text-uppercase fw-semibold text-black">(Selected Works)</p>
+            <a href="portfolio.html" class="text-uppercase fw-semibold">See All Projects <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="project-container">
+            <div class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>08</p>
+                  <div class="line"></div>
+                  <p>2025</p>
+                </div>
+                <a href="projects/restaurant.html" class="img-wrapper">
+                  <img src="./assets/images/restaurant.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Restaurant Reservation System</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">Data Structures</a>
+                    <a href="#" class="tag">Object Oriented Programming</a>
+					<a href="#" class="tag">C++</a>
+                  </div>
+                  <a href="projects/restaurant.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div data-delay=".2" class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>04</p>
+                  <div class="line"></div>
+                  <p>2025</p>
+                </div>
+                <a href="projects/river-raid.html" class="img-wrapper">
+                  <img src="./assets/images/river.png" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">River Raid</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">Object Oriented Programming</a>
+                    <a href="#" class="tag">C++</a>
+					<a href="#" class="tag">Algorithms</a>
+					<a href="#" class="tag">Game Development</a>
+                  </div>
+                  <a href="projects/river-raid.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>12</p>
+                  <div class="line"></div>
+                  <p>2024</p>
+                </div>
+                <a href="projects/medical.html" class="img-wrapper">
+                  <img src="./assets/images/medical.jpg" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Medical Diagnosis system</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">Algorithms</a>
+                    <a href="#" class="tag">Python</a>
+					<a href="#" class="tag">Procedural Programming</a>
+					<a href="#" class="tag">Medical Field</a>
+
+                  </div>
+                  <a href="projects/medical.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div data-delay=".2" class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>05</p>
+                  <div class="line"></div>
+                  <p>2023</p>
+                </div>
+                <a href="projects/green-grow.html" class="img-wrapper">
+                  <img src="./assets/images/iot.jpg" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Smart Agricultural feedback control system</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">Agriculture</a>
+                    <a href="#" class="tag">Arduino</a>
+					<a href="#" class="tag">IoT</a>
+					<a href="#" class="tag">Embedded Systems</a>
+                  </div>
+                  <a href="projects/green-grow.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>05</p>
+                  <div class="line"></div>
+                  <p>2022</p>
+                </div>
+                <a href="projects/agriculture.html" class="img-wrapper">
+                  <img src="./assets/images/agriculture.jpg" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Into an AI Agricultural Future</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">Agriculture</a>
+                    <a href="#" class="tag">Renewable Energy</a>
+					<a href="#" class="tag">Fertilizers</a>
+					<a href="#" class="tag">Arduino</a>
+					<a href="#" class="tag">IoT</a>
+                  </div>
+                  <a href="projects/agriculture.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div data-delay=".2" class="apear-down project-card">
+              <div>
+                <div class="top d-flex justify-content-between gap-2 align-items-center">
+                  <p>02</p>
+                  <div class="line"></div>
+                  <p>2023</p>
+                </div>
+                <a href="projects/beet-water.html" class="img-wrapper">
+                  <img src="./assets/images/beet.jpg" class="img-fluid" alt="" />
+                </a>
+                <h3 class="mb-3">Beet Water Purification System</h3>
+                <div class="bottom d-flex overflow-hidden">
+                  <div class="tags">
+                    <a href="#" class="tag">Agriculture</a>
+                    <a href="#" class="tag">Water Purification</a>
+					<a href="#" class="tag">Pollution</a>
+                    <a href="#" class="tag">Total Dissolved Salts (TDS)</a>
+                  </div>
+                  <a href="projects/beet-water.html" class="arrow">
+                    <div class="inner fs-3">
+                      <i class="ph ph-arrow-up-right"></i>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+ <!-- footer -->
+      <footer class="footer pt-120">
+  <div class="container">
+    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br />
+      let's create something great together
+    </h2>
+    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
+    <div class="pb-120 d-flex justify-content-center">
+      <a href="contact-me.html" class="connect">
+        <span class="fs-4 fw-semibold z-3">Connect Me</span>
+        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+        <div class="ball"></div>
+      </a>
+    </div>
+    <div class="row">
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">phone</p>
+          <a href="tel:+201010692070">+201 010 692 070</a>
+        </div>
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">email</p>
+          <a href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
+        </div>
+      </div>
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+          <div class="d-flex flex-column justify-content-between h-100">
+            <p class="text-uppercase">Social</p>
+            <div>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.linkedin.com/in/mohamed-tamer-562921231/">Linkedin<i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.facebook.com/mohammed.tamer.155813">Facebook<i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.instagram.com/mohammed_tamer06/">Instagram<i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright d-flex justify-content-center">
+      <p class="text-center">© <span id="year"></span> Mohamed Tamer. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+    </main>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script defer src="assets/js/app.js"></script></body>
 </html>
+
+

@@ -1,164 +1,140 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#101411" />
-    <title>GeoTokNet | Mohamed Tamer</title>
-    <meta
-      name="description"
-      content="A compact deep-learning model exploring how depression detection transfers across EEG datasets and electrode configurations."
-    />
-    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="../assets/css/portfolio.css" />
-    <link
-      rel="canonical"
-      href="https://mohamedo6.github.io/Depi_portfolio/projects/geotoknet.html"
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="GeoTokNet | Mohamed Tamer" />
-    <meta
-      property="og:description"
-      content="A compact deep-learning model exploring how depression detection transfers across EEG datasets and electrode configurations."
-    />
-    <meta
-      property="og:image"
-      content="https://mohamedo6.github.io/Depi_portfolio/assets/images/mohamed-tamer.webp"
-    />
-    <script src="../assets/js/portfolio.js" defer></script>
-  </head>
-  <body id="top">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="wordmark" href="../index.html" aria-label="Mohamed Tamer home"
-          >mt<span>.</span></a
-        ><button
-          class="menu-toggle"
-          aria-expanded="false"
-          aria-controls="navigation"
-        >
-          Menu <span>+</span>
-        </button>
-        <nav id="navigation" aria-label="Main navigation">
-          <a href="../index.html#about">About</a
-          ><a href="../index.html#work">Selected work</a
-          ><a href="../index.html#experience">Experience</a
-          ><a class="nav-contact" href="../index.html#contact"
-            >Let's talk <span class="tiny-dot" aria-hidden="true"></span
-          ></a>
-        </nav>
-      </div>
-    </header>
-    <main class="container case-study" id="main">
-      <a class="text-link back-link" href="../index.html#work"
-        >All selected work</a
-      >
-      <p class="eyebrow">Deep learning · EEG</p>
-      <h1>GeoTokNet<span class="accent">.</span></h1>
-      <p class="case-lead">
-        A compact deep-learning model exploring how depression detection
-        transfers across EEG datasets and electrode configurations.
-      </p>
-      <div class="case-meta">
-        <div>
-          <span>Role</span>
-          <p>Research co-lead · Team of five</p>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="../assets/images/favicon.svg" type="image/x-icon" />
+    <title>Uniqeme - Personal Portfolio HTML Bootstrap Template</title>
+  <link href="../assets/css/style.css" rel="stylesheet"></head>
+  <body>
+    <!-- go to top -->
+    <button class="go-to-top">
+      <i class="ph-bold ph-arrow-up"></i>
+    </button>
+
+    <!-- loader -->
+    <div class="loader-wrapper">
+      <span class="loader"></span>
+    </div>
+  <!-- Header -->
+    <nav class="navbar-top">
+  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
+    <a href="../index.html" class="logo d-inline-flex">
+      <img src="../assets/images/logo.png" class="img-fluid" alt="" />
+    </a>
+    <div class="menu-wrapper">
+      <ul class="menu-list d-none d-lg-flex">
+        <li><a href="../index.html" class="menu-link">Home</a></li>
+        <li><a href="../about-me.html" class="menu-link">About Me</a></li>
+        <li class="submenu">
+          <button>What I Do<i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="../services.html">Services</a></li>
+            <li><a class="menu-link dropdown-item" href="../service-details.html">Service Details</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <button>Portfolio <i class="ph ph-caret-down"></i></button>
+          <ul class="submenu-dropdown">
+            <li><a class="menu-link dropdown-item" href="../portfolio.html">Portfolio</a></li>
+            <li><a class="menu-link dropdown-item" href="../portfolio-details.html">Portfolio Details</a></li>
+          </ul>
+        </li>
+        <li><a href="../contact-me.html" class="menu-link">Contact Me</a></li>
+      </ul>
+    </div>
+    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
+  </div>
+  <div class="mobile-menu d-lg-none">
+    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+      <img src="../assets/images/logo.png" alt="" />
+      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
+    </div>
+    <ul class="menu-list" id="mobile-menu">
+      <li><a href="../index.html" class="menu-link active">Home</a></li>
+      <li><a href="../about-me.html" class="menu-link">About Me</a></li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
+        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="../services.html">Services</a></li>
+            <li><a href="../service-details.html">Service Details</a></li>
+          </ul>
         </div>
-        <div>
-          <span>Timeline</span>
-          <p>2026 — Present</p>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
+        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="../portfolio.html">Portfolio</a></li>
+            <li><a href="../portfolio-details.html">Portfolio Details</a></li>
+          </ul>
         </div>
-        <div>
-          <span>Toolkit</span>
-          <p>PyTorch / MNE-Python / EEG</p>
+      </li>
+      <li class="submenu">
+        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
+        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
+          <ul class="submenu-dropdown">
+            <li><a href="../blogs.html">Blog</a></li>
+            <li><a href="../blog-details.html">Blog Details</a></li>
+          </ul>
         </div>
-      </div>
-      <div class="case-art project-art eeg">
-        <svg viewBox="0 0 360 250" aria-hidden="true">
-          <ellipse cx="180" cy="127" rx="86" ry="103" class="outline" />
-          <g class="connections">
-            <path d="M180 104 L180 52" />
-            <path d="M180 104 L135 72" />
-            <path d="M180 104 L225 72" />
-            <path d="M180 104 L111 110" />
-            <path d="M180 104 L180 104" />
-            <path d="M180 104 L249 110" />
-            <path d="M180 104 L120 155" />
-            <path d="M180 104 L180 164" />
-            <path d="M180 104 L240 155" />
-            <path d="M180 104 L149 199" />
-            <path d="M180 104 L211 199" />
-          </g>
-          <g class="nodes">
-            <circle cx="180" cy="52" r="5" />
-            <circle cx="135" cy="72" r="5" />
-            <circle cx="225" cy="72" r="5" />
-            <circle cx="111" cy="110" r="5" />
-            <circle cx="180" cy="104" r="5" />
-            <circle cx="249" cy="110" r="5" />
-            <circle cx="120" cy="155" r="5" />
-            <circle cx="180" cy="164" r="5" />
-            <circle cx="240" cy="155" r="5" />
-            <circle cx="149" cy="199" r="5" />
-            <circle cx="211" cy="199" r="5" />
-          </g>
-          <path
-            class="signal"
-            d="M25 133h23l8-20 10 42 12-63 11 41h20m140 0h18l8-20 11 40 11-62 12 42h26"
-          /></svg
-        ><span class="art-caption">GeoTokNet</span>
-      </div>
-      <div class="case-body">
-        <section>
-          <h2>The question</h2>
-          <p>
-            EEG datasets differ in electrode placement, channel count, and
-            acquisition conditions. A useful model needs to generalize beyond
-            the dataset it was trained on.
-          </p>
-        </section>
-        <section>
-          <h2>My contribution</h2>
-          <p>
-            Co-led a faculty-supervised student research team at Zewail City.
-            Built preprocessing with filtering, resampling, ICA artefact
-            removal, and epoching; harmonized six public datasets from five
-            countries; and ran multi-seed training, ablations, and cross-dataset
-            evaluation.
-          </p>
-        </section>
-        <section>
-          <h2>What came out of it</h2>
-          <p>
-            The 137K-parameter model treats electrodes as tokens with scalp
-            coordinates and accommodates 16–128 channels. Experiments reported
-            in my research CV reached a mean ROC-AUC of 0.87 on an unseen
-            clinical cohort across ten seeds. These are research results, not a
-            clinical diagnostic claim.
-          </p>
-        </section>
-        <aside class="project-note">
-          Manuscript in preparation, 2026. Supervised by Dr. Mohamed Maher Ata.
-          Equal contribution among student authors.
-        </aside>
-        <div class="case-actions">
-          <a
-            class="text-link"
-            href="mailto:mohammed.tamer06@gmail.com?subject=GeoTokNet"
-            >Discuss this project</a
-          >
+      </li>
+      <li><a href="../contact-me.html" class="menu-link">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
+    
+    <main><section class="pt-120 pb-120"><div class="container"><h1 class="fade_up_anim display-1 hero-name mb-4"><span class="first">GeoTokNet</span></h1><p class="fw-medium fs-5 mb-60">A compact deep-learning model exploring how depression detection transfers across EEG datasets and electrode configurations.</p><div class="row g-4 mb-60"><div class="col-md-4"><h4>Role</h4><p>Research co-lead · Team of five</p></div><div class="col-md-4"><h4>Timeline</h4><p>2026 — Present</p></div><div class="col-md-4"><h4>Tools</h4><p>PyTorch / MNE-Python / EEG</p></div></div><img src="../assets/images/mohamed-tamer.webp" class="img-fluid mb-60" style="max-height:500px;object-fit:contain" alt="GeoTokNet"><h2 class="title-anim display-4 fw-bold mb-4 border-bottom border-black pb-4">Project Overview</h2><div class="row"><div class="col-md-8 offset-md-4"><h4 class="mb-3">The Challenge</h4><p class="mb-60">EEG datasets differ in electrode placement, channel count, and acquisition conditions. A useful model needs to generalize beyond the dataset it was trained on.</p><h4 class="mb-3">My Contribution</h4><p class="mb-60">Co-led a faculty-supervised student research team at Zewail City. Built preprocessing with filtering, resampling, ICA artefact removal, and epoching; harmonized six public datasets from five countries; and ran multi-seed training, ablations, and cross-dataset evaluation.</p><h4 class="mb-3">Results &amp; Learning</h4><p class="mb-4">The 137K-parameter model treats electrodes as tokens with scalp coordinates and accommodates 16–128 channels. Experiments reported in my research CV reached a mean ROC-AUC of 0.87 on an unseen clinical cohort across ten seeds. These are research results, not a clinical diagnostic claim.</p><p class="mb-60">Manuscript in preparation, 2026. Supervised by Dr. Mohamed Maher Ata. Equal contribution among student authors.</p></div></div><a class="white-btn" href="../portfolio.html">Back to Projects</a></div></section><!-- footer -->
+      <footer class="footer pt-120">
+  <div class="container">
+    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br />
+      let's create something great together
+    </h2>
+    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
+    <div class="pb-120 d-flex justify-content-center">
+      <a href="../contact-me.html" class="connect">
+        <span class="fs-4 fw-semibold z-3">Connect Me</span>
+        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+        <div class="ball"></div>
+      </a>
+    </div>
+    <div class="row">
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">phone</p>
+          <a href="tel:+201010692070">+201 010 692 070</a>
+        </div>
+        <div class="footer-box border-start-0 border-bottom-0 apear-down">
+          <p class="text-uppercase">email</p>
+          <a href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
         </div>
       </div>
-      <div class="next-project">
-        <span>Keep exploring</span
-        ><a href="metr.html">Metr <span aria-hidden="true">+</span></a>
+      <div class="col-md-6 px-md-0">
+        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+          <div class="d-flex flex-column justify-content-between h-100">
+            <p class="text-uppercase">Social</p>
+            <div>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.linkedin.com/in/mohamed-tamer-562921231/">Linkedin<i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.facebook.com/mohammed.tamer.155813">Facebook<i class="ph ph-arrow-up-right"></i></a>
+              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.instagram.com/mohammed_tamer06/">Instagram<i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
       </div>
+    </div>
+    <div class="copyright d-flex justify-content-center">
+      <p class="text-center">© <span id="year"></span> Mohamed Tamer. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+
     </main>
-    <footer class="container footer">
-      <a class="wordmark" href="../index.html">mt<span>.</span></a>
-      <p>© <span data-year>2026</span> Mohamed Tamer</p>
-      <a href="../index.html#top">Back to top</a>
-    </footer>
-  </body>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script defer src="../assets/js/app.js"></script></body>
 </html>
+
+
