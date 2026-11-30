@@ -1,416 +1,446 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="./assets/images/favicon.svg" type="image/x-icon" />
-    <title>Uniqeme - Personal Portfolio HTML Bootstrap Template</title>
-  <link href="assets/css/style.css" rel="stylesheet"></head>
-  <body>
-    <!-- go to top -->
-    <button class="go-to-top">
-      <i class="ph-bold ph-arrow-up"></i>
-    </button>
-
-    <!-- loader -->
-    <div class="loader-wrapper">
-      <span class="loader"></span>
-    </div>
-    <!-- Header -->
-    <nav class="navbar-top">
-  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
-    <a href="index.html" class="logo d-inline-flex">
-      <img src="./assets/images/logo.png" class="img-fluid" alt="" />
-    </a>
-    <div class="menu-wrapper">
-      <ul class="menu-list d-none d-lg-flex">
-        <li><a href="index.html" class="menu-link">Home</a></li>
-        <li><a href="about-me.html" class="menu-link">About Me</a></li>
-        <li class="submenu">
-          <button>What I Do<i class="ph ph-caret-down"></i></button>
-          <ul class="submenu-dropdown">
-            <li><a class="menu-link dropdown-item" href="services.html">Services</a></li>
-            <li><a class="menu-link dropdown-item" href="service-details.html">Service Details</a></li>
-          </ul>
-        </li>
-        <li class="submenu">
-          <button>Portfolio <i class="ph ph-caret-down"></i></button>
-          <ul class="submenu-dropdown">
-            <li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
-            <li><a class="menu-link dropdown-item" href="portfolio-details.html">Portfolio Details</a></li>
-          </ul>
-        </li>
-        <li class="submenu">
-          <button>Insight <i class="ph ph-caret-down"></i></button>
-          <ul class="submenu-dropdown">
-            <li><a class="menu-link dropdown-item" href="blogs.html">Blog</a></li>
-            <li><a class="menu-link dropdown-item" href="blog-details.html">Blog Details</a></li>
-          </ul>
-        </li>
-        <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
-      </ul>
-    </div>
-    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
-  </div>
-  <div class="mobile-menu d-lg-none">
-    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
-      <img src="./assets/images/logo.png" alt="" />
-      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
-    </div>
-    <ul class="menu-list" id="mobile-menu">
-      <li><a href="index.html" class="menu-link active">Home</a></li>
-      <li><a href="about-me.html" class="menu-link">About Me</a></li>
-      <li class="submenu">
-        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
-        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
-          <ul class="submenu-dropdown">
-            <li><a href="services.html">Services</a></li>
-            <li><a href="service-details.html">Service Details</a></li>
-          </ul>
-        </div>
-      </li>
-      <li class="submenu">
-        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
-        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
-          <ul class="submenu-dropdown">
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="portfolio-details.html">Portfolio Details</a></li>
-          </ul>
-        </div>
-      </li>
-      <li class="submenu">
-        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
-        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
-          <ul class="submenu-dropdown">
-            <li><a href="blogs.html">Blog</a></li>
-            <li><a href="blog-details.html">Blog Details</a></li>
-          </ul>
-        </div>
-      </li>
-      <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
-    </ul>
-  </div>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="./assets/images/favicon.svg" rel="shortcut icon" type="image/svg+xml"/>
+<title>Research &amp; Project Notes | Mohamed Tamer</title>
+<link href="assets/css/style.css" rel="stylesheet"/><meta content="A collection of Mohamed Tamer’s research, AI, data, and engineering project notes." name="description"/><meta content="Research &amp; Project Notes | Mohamed Tamer" property="og:title"/><meta content="A collection of Mohamed Tamer’s research, AI, data, and engineering project notes." property="og:description"/><meta content="https://mohamedo6.github.io/Depi_portfolio/assets/images/mohamed-tamer.webp" property="og:image"/><link href="https://mohamedo6.github.io/Depi_portfolio/blogs.html" rel="canonical"/></head>
+<body>
+<!-- go to top -->
+<button aria-label="Back to top" class="go-to-top" type="button">
+<i class="ph-bold ph-arrow-up"></i>
+</button>
+<!-- loader -->
+<div class="loader-wrapper">
+<span class="loader"></span>
+</div>
+<!-- Header -->
+<nav class="navbar-top">
+<div class="navbar-wrapper d-flex align-items-center justify-content-between">
+<a class="logo d-inline-flex" href="index.html"><span class="fw-bolder fs-4 text-black">MOHAMED TAMER <span class="text-primary">°</span></span></a>
+<div class="menu-wrapper">
+<ul class="menu-list d-none d-lg-flex">
+<li><a class="menu-link" href="index.html">Home</a></li>
+<li><a class="menu-link" href="about-me.html">About Me</a></li>
+<li class="submenu">
+<button>What I Do<i class="ph ph-caret-down"></i></button>
+<ul class="submenu-dropdown">
+<li><a class="menu-link dropdown-item" href="services.html">What I Do</a></li>
+<li><a class="menu-link dropdown-item" href="service-details.html">My Approach</a></li>
+</ul>
+</li>
+<li class="submenu">
+<button>Portfolio <i class="ph ph-caret-down"></i></button>
+<ul class="submenu-dropdown">
+<li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
+<li><a class="menu-link dropdown-item" href="portfolio-details.html">Project Overview</a></li>
+<li><a class="menu-link dropdown-item" href="blogs.html">Research &amp; Notes</a></li></ul>
+</li>
+<li class="submenu">
+<button>Insight <i class="ph ph-caret-down"></i></button>
+<ul class="submenu-dropdown">
+<li><a class="menu-link dropdown-item" href="blogs.html">Research &amp; Notes</a></li>
+<li><a class="menu-link dropdown-item" href="blog-details.html">Research Overview</a></li>
+</ul>
+</li>
+<li><a class="menu-link" href="contact-me.html">Contact Me</a></li>
+</ul>
+</div>
+<button aria-label="Open navigation" class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent" type="button"><i class="ph ph-list"></i></button>
+</div>
+<div class="mobile-menu d-lg-none">
+<div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+<span class="fw-bolder fs-4">MOHAMED TAMER</span>
+<button aria-label="Close navigation" class="menu-close-btn bg-transparent f-center fs-4" type="button"><i class="ph ph-x"></i></button>
+</div>
+<ul class="menu-list" id="mobile-menu">
+<li><a class="menu-link active" href="index.html">Home</a></li>
+<li><a class="menu-link" href="about-me.html">About Me</a></li>
+<li class="submenu">
+<button class="collapsed" data-bs-target="#mservice" data-bs-toggle="collapse">What I Do <i class="ph ph-caret-up"></i></button>
+<div class="collapse" data-bs-parent="#mobile-menu" id="mservice">
+<ul class="submenu-dropdown">
+<li><a href="services.html">What I Do</a></li>
+<li><a href="service-details.html">My Approach</a></li>
+</ul>
+</div>
+</li>
+<li class="submenu">
+<button class="collapsed" data-bs-target="#mport" data-bs-toggle="collapse">Portfolio <i class="ph ph-caret-up"></i></button>
+<div class="collapse" data-bs-parent="#mobile-menu" id="mport">
+<ul class="submenu-dropdown">
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="portfolio-details.html">Project Overview</a></li>
+</ul>
+</div>
+</li>
+<li class="submenu">
+<button class="collapsed" data-bs-target="#mblog" data-bs-toggle="collapse">Research &amp; Notes <i class="ph ph-caret-up"></i></button>
+<div class="collapse" data-bs-parent="#mobile-menu" id="mblog">
+<ul class="submenu-dropdown">
+<li><a href="blogs.html">Research &amp; Notes</a></li>
+<li><a href="blog-details.html">Research Overview</a></li>
+</ul>
+</div>
+</li>
+<li><a class="menu-link" href="contact-me.html">Contact Me</a></li>
+</ul>
+</div>
 </nav>
-
-    <main>
-      <!-- hero  -->
-      <section class="hero pt-120 pb-120">
-        <div class="hero-inner d-block">
-          <div class="container">
-            <div class="text-center">
-              <h1 class="fade_up_anim display-1 hero-name">
-                <span class="first">Best</span>
-                <span class="last">Blogs</span> <br />
-              </h1>
-            </div>
-            <div class="max-w-620 text-center">
-              <p data-delay=".2" class="fade_up_anim fw-medium fs-5">Get into our most recent thoughts and discoveries from the field of digital design, where innovation meets creativity.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- blog section -->
-      <section class="blogs pb-120">
-        <div class="container">
-          <div class="d-flex justify-content-between align-content-center gap-3 flex-wrap pb-60 mb-60 border-bottom border-black">
-            <p class="fw-semibold text-uppercase">(Blogs &amp; resources)</p>
-            <ul class="nav nav-pills" id="pills-tab" role="tablist">
-              <li class="nav-item" role="presentation">
-                <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">All</button>
-              </li>
-              <li class="nav-item" role="presentation">
-                <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Insights</button>
-              </li>
-              <li class="nav-item" role="presentation">
-                <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Product Update</button>
-              </li>
-              <li class="nav-item" role="presentation">
-                <button class="nav-link" id="pills-disabled-tab" data-bs-toggle="pill" data-bs-target="#pills-disabled" type="button" role="tab" aria-controls="pills-disabled" aria-selected="false">Industry Insights</button>
-              </li>
-            </ul>
-          </div>
-
-          <div class="tab-content mb-60" id="pills-tabContent">
-            <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
-              <div class="row gy-4">
-                <div class="col-md-6 col-xl-4">
-                  <div class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Building brand through customer service</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-1.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div data-delay=".2" class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Designers on what makes a good branding</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-2.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div data-delay=".4" class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Follow Your Own Design Process</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-3.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Building brand through customer service</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-4.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div data-delay=".2" class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Designers on what makes a good branding</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-5.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div data-delay=".4" class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Follow Your Own Design Process</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-6.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
-              <div class="row gy-4 gy-xl-0">
-                <div class="col-md-6 col-xl-4">
-                  <div class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Follow Your Own Design Process</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-3.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div data-delay=".2" class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Building brand through customer service</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-4.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
-              <div class="row gy-4 gy-xl-0">
-                <div class="col-md-6 col-xl-4">
-                  <div class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Building brand through customer service</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-1.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div data-delay=".2" class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Designers on what makes a good branding</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-2.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="tab-pane fade" id="pills-disabled" role="tabpanel" aria-labelledby="pills-disabled-tab" tabindex="0">
-              <div class="row gy-4 gy-xl-0">
-                <div class="col-md-6 col-xl-4">
-                  <div class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Designers on what makes a good branding</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-5.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6 col-xl-4">
-                  <div data-delay=".2" class="fade_up_anim blog-card">
-                    <div class="inner">
-                      <div class="d-flex align-items-center gap-3 mb-30">
-                        <p>UI Design</p>
-                        <p>—</p>
-                        <p>22 June 2024</p>
-                      </div>
-                      <h3 class="mb-30 fw-bolder h3">Follow Your Own Design Process</h3>
-                      <a href="blog-details.html" class="img-wrapper rounded-3 mb-30">
-                        <img src="./assets/images/blog-6.png" class="img-fluid w-100 rounded-3" alt="" />
-                      </a>
-                      <p class="mb-30">Duis aute irure dolor in voluptate velit cillum dolore eu fugiat nulla pariatur.</p>
-                      <a href="blog-details.html" class="d-flex fw-semibold align-items-center gap-2">Read More <i class="ph ph-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- pagination -->
-          <div class="pagination">
-            <a href="#" class="active">1</a>
-            <a href="#">2</a>
-            <a href="#">3</a>
-            <a href="#"><i class="ph ph-caret-right"></i></a>
-          </div>
-        </div>
-      </section>
-
-      <!-- footer -->
-      <footer class="footer pt-120">
-  <div class="container">
-    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
-      Reach out and <br />
+<main>
+<!-- hero  -->
+<section class="hero pt-120 pb-120">
+<div class="hero-inner d-block">
+<div class="container">
+<div class="text-center">
+<h1 class="fade_up_anim display-1 hero-name"><span class="first">Research</span> <span class="last">&amp; Notes</span></h1>
+</div>
+<div class="max-w-620 text-center">
+<p class="fade_up_anim fw-medium fs-5" data-delay=".2">A closer look at the research questions, tools, and project work behind this portfolio.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- blog section -->
+<section class="blogs pb-120">
+<div class="container">
+<div class="d-flex justify-content-between align-content-center gap-3 flex-wrap pb-60 mb-60 border-bottom border-black">
+<p class="fw-semibold text-uppercase">(Blogs &amp; resources)</p>
+<ul class="nav nav-pills" id="pills-tab" role="tablist">
+<li class="nav-item" role="presentation">
+<button aria-controls="pills-home" aria-selected="true" class="nav-link active" data-bs-target="#pills-home" data-bs-toggle="pill" id="pills-home-tab" role="tab" type="button">All Work</button>
+</li>
+<li class="nav-item" role="presentation">
+<button aria-controls="pills-profile" aria-selected="false" class="nav-link" data-bs-target="#pills-profile" data-bs-toggle="pill" id="pills-profile-tab" role="tab" type="button">Research</button>
+</li>
+<li class="nav-item" role="presentation">
+<button aria-controls="pills-contact" aria-selected="false" class="nav-link" data-bs-target="#pills-contact" data-bs-toggle="pill" id="pills-contact-tab" role="tab" type="button">AI &amp; Data</button>
+</li>
+<li class="nav-item" role="presentation">
+<button aria-controls="pills-disabled" aria-selected="false" class="nav-link" data-bs-target="#pills-disabled" data-bs-toggle="pill" id="pills-disabled-tab" role="tab" type="button">Engineering</button>
+</li>
+</ul>
+</div>
+<div class="tab-content mb-60" id="pills-tabContent">
+<div aria-labelledby="pills-home-tab" class="tab-pane fade show active" id="pills-home" role="tabpanel" tabindex="0">
+<div class="row gy-4"><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Deep learning</p>
+<p>—</p>
+<p>2026 — Present</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">GeoTokNet</h3>
+<a class="img-wrapper rounded-3 mb-30" href="blog-details.html">
+<img alt="GeoTokNet" class="img-fluid w-100 rounded-3" src="./assets/images/geotoknet-cover.svg"/>
+</a>
+<p class="mb-30">Montage-agnostic EEG modeling for depression-detection research, evaluated across datasets and electrode configurations.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="blog-details.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Natural language processing</p>
+<p>—</p>
+<p>2026</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Metr</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/metr.html">
+<img alt="Metr" class="img-fluid w-100 rounded-3" src="./assets/images/metr-cover.svg"/>
+</a>
+<p class="mb-30">A five-person Arabic contract-analysis project combining OCR, retrieval over Egyptian law, and language models. My focus was transformer-based unfair-clause detection.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/metr.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Business intelligence</p>
+<p>—</p>
+<p>2025 — 2026</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Data Analytics &amp; Power BI</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/analytics.html">
+<img alt="Data Analytics &amp; Power BI" class="img-fluid w-100 rounded-3" src="./assets/images/analytics-cover.svg"/>
+</a>
+<p class="mb-30">Power Query, data modeling, DAX, and interactive reporting through DEPI, alongside Python and Power BI analysis of the CDMX housing market.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/analytics.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Assistive technology</p>
+<p>—</p>
+<p>Oct 2023 — Feb 2024</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Smart wheelchair</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/wheelchair.html">
+<img alt="Smart wheelchair" class="img-fluid w-100 rounded-3" src="./assets/images/wheelchair-cover.svg"/>
+</a>
+<p class="mb-30">An assistive navigation project exploring joystick, voice, and map-based destination control.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/wheelchair.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>IoT</p>
+<p>—</p>
+<p>Feb — Jun 2023</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Green Grow</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/green-grow.html">
+<img alt="Green Grow" class="img-fluid w-100 rounded-3" src="./assets/images/iot.jpg"/>
+</a>
+<p class="mb-30">An automated farming project using sensors and feedback control to manage growing conditions.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/green-grow.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Software engineering</p>
+<p>—</p>
+<p>Apr 2025</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">River Raid</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/river-raid.html">
+<img alt="River Raid" class="img-fluid w-100 rounded-3" src="./assets/images/river.png"/>
+</a>
+<p class="mb-30">A River Raid-style game built with object-oriented programming, collision detection, and interactive gameplay.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/river-raid.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div></div>
+</div>
+<div aria-labelledby="pills-profile-tab" class="tab-pane fade" id="pills-profile" role="tabpanel" tabindex="0">
+<div class="row gy-4 gy-xl-0"><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Deep learning</p>
+<p>—</p>
+<p>2026 — Present</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">GeoTokNet</h3>
+<a class="img-wrapper rounded-3 mb-30" href="blog-details.html">
+<img alt="GeoTokNet" class="img-fluid w-100 rounded-3" src="./assets/images/geotoknet-cover.svg"/>
+</a>
+<p class="mb-30">Montage-agnostic EEG modeling for depression-detection research, evaluated across datasets and electrode configurations.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="blog-details.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Assistive technology</p>
+<p>—</p>
+<p>Oct 2023 — Feb 2024</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Smart wheelchair</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/wheelchair.html">
+<img alt="Smart wheelchair" class="img-fluid w-100 rounded-3" src="./assets/images/wheelchair-cover.svg"/>
+</a>
+<p class="mb-30">An assistive navigation project exploring joystick, voice, and map-based destination control.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/wheelchair.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>IoT</p>
+<p>—</p>
+<p>Feb — Jun 2023</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Green Grow</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/green-grow.html">
+<img alt="Green Grow" class="img-fluid w-100 rounded-3" src="./assets/images/iot.jpg"/>
+</a>
+<p class="mb-30">An automated farming project using sensors and feedback control to manage growing conditions.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/green-grow.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div></div>
+</div>
+<div aria-labelledby="pills-contact-tab" class="tab-pane fade" id="pills-contact" role="tabpanel" tabindex="0">
+<div class="row gy-4 gy-xl-0"><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Natural language processing</p>
+<p>—</p>
+<p>2026</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Metr</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/metr.html">
+<img alt="Metr" class="img-fluid w-100 rounded-3" src="./assets/images/metr-cover.svg"/>
+</a>
+<p class="mb-30">A five-person Arabic contract-analysis project combining OCR, retrieval over Egyptian law, and language models. My focus was transformer-based unfair-clause detection.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/metr.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Business intelligence</p>
+<p>—</p>
+<p>2025 — 2026</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Data Analytics &amp; Power BI</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/analytics.html">
+<img alt="Data Analytics &amp; Power BI" class="img-fluid w-100 rounded-3" src="./assets/images/analytics-cover.svg"/>
+</a>
+<p class="mb-30">Power Query, data modeling, DAX, and interactive reporting through DEPI, alongside Python and Power BI analysis of the CDMX housing market.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/analytics.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Python</p>
+<p>—</p>
+<p>Jan 2025</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Medical Diagnosis Support System</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/medical.html">
+<img alt="Medical Diagnosis Support System" class="img-fluid w-100 rounded-3" src="./assets/images/medical.jpg"/>
+</a>
+<p class="mb-30">A Python project exploring symptom and data matching for diagnosis support.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/medical.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div></div>
+</div>
+<div aria-labelledby="pills-disabled-tab" class="tab-pane fade" id="pills-disabled" role="tabpanel" tabindex="0">
+<div class="row gy-4 gy-xl-0"><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Software engineering</p>
+<p>—</p>
+<p>Apr 2025</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">River Raid</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/river-raid.html">
+<img alt="River Raid" class="img-fluid w-100 rounded-3" src="./assets/images/river.png"/>
+</a>
+<p class="mb-30">A River Raid-style game built with object-oriented programming, collision detection, and interactive gameplay.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/river-raid.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Software</p>
+<p>—</p>
+<p>Aug 2025</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Restaurant Simulation System</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/restaurant.html">
+<img alt="Restaurant Simulation System" class="img-fluid w-100 rounded-3" src="./assets/images/restaurant.png"/>
+</a>
+<p class="mb-30">A restaurant simulation project using object-oriented C++ and custom data structures.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/restaurant.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>IoT</p>
+<p>—</p>
+<p>Jul 2022 — Mar 2023</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Into an AI Agricultural Future</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/agriculture.html">
+<img alt="Into an AI Agricultural Future" class="img-fluid w-100 rounded-3" src="./assets/images/agriculture.jpg"/>
+</a>
+<p class="mb-30">An agricultural environment managed through a mobile application and feedback control.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/agriculture.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div><div class="col-md-6 col-xl-4">
+<div class="fade_up_anim blog-card">
+<div class="inner">
+<div class="d-flex align-items-center gap-3 mb-30">
+<p>Sustainability</p>
+<p>—</p>
+<p>Oct 2023 — Jan 2024</p>
+</div>
+<h3 class="mb-30 fw-bolder h3">Beet Sugar Water Treatment</h3>
+<a class="img-wrapper rounded-3 mb-30" href="projects/beet-water.html">
+<img alt="Beet Sugar Water Treatment" class="img-fluid w-100 rounded-3" src="./assets/images/beet.jpg"/>
+</a>
+<p class="mb-30">A water treatment concept designed to prepare beet sugar wastewater for irrigation.</p>
+<a class="d-flex fw-semibold align-items-center gap-2" href="projects/beet-water.html">Read More <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<!-- pagination -->
+</div>
+</section>
+<!-- footer -->
+<footer class="footer pt-120">
+<div class="container">
+<h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br/>
       let's create something great together
     </h2>
-    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:markcontact@example.com">contact@example.com</a>
-    <div class="pb-120 d-flex justify-content-center">
-      <a href="contact-me.html" class="connect">
-        <span class="fs-4 fw-semibold z-3">Connect Me</span>
-        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
-        <div class="ball"></div>
-      </a>
-    </div>
-    <div class="row">
-      <div class="col-md-6 px-md-0">
-        <div class="footer-box border-start-0 border-bottom-0 apear-down">
-          <p class="text-uppercase">phone</p>
-          <a href="tel:+4407557623301">+44 07557 623 301</a>
-        </div>
-        <div class="footer-box border-start-0 border-bottom-0 apear-down">
-          <p class="text-uppercase">email</p>
-          <a href="mailto:mail@example.com">mail@example.com</a>
-        </div>
-      </div>
-      <div class="col-md-6 px-md-0">
-        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
-          <div class="d-flex flex-column justify-content-between h-100">
-            <p class="text-uppercase">Social</p>
-            <div>
-              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Twitter <i class="ph ph-arrow-up-right"></i></a>
-              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Facebook <i class="ph ph-arrow-up-right"></i></a>
-              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Behance <i class="ph ph-arrow-up-right"></i></a>
-              <a class="d-flex align-items-center gap-1 justify-content-end" href="#">Linkedin <i class="ph ph-arrow-up-right"></i></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="copyright d-flex justify-content-center">
-      <p class="text-center">© <span id="year"></span> Mohamed Tamer. All Rights Reserved.</p>
-    </div>
-  </div>
+<a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
+<div class="pb-120 d-flex justify-content-center">
+<a class="connect" href="contact-me.html">
+<span class="fs-4 fw-semibold z-3">Connect Me</span>
+<i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+<div class="ball"></div>
+</a>
+</div>
+<div class="row">
+<div class="col-md-6 px-md-0">
+<div class="footer-box border-start-0 border-bottom-0 apear-down">
+<p class="text-uppercase">phone</p>
+<a href="tel:+201010692070">+201 010 692 070</a>
+</div>
+<div class="footer-box border-start-0 border-bottom-0 apear-down">
+<p class="text-uppercase">email</p>
+<a href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
+</div>
+</div>
+<div class="col-md-6 px-md-0">
+<div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+<div class="d-flex flex-column justify-content-between h-100">
+<p class="text-uppercase">Social</p>
+<div>
+<a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.linkedin.com/in/mohamed-tamer-562921231/" rel="noopener noreferrer">Linkedin<i class="ph ph-arrow-up-right"></i></a>
+<a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.facebook.com/mohammed.tamer.155813">Facebook<i class="ph ph-arrow-up-right"></i></a>
+<a class="d-flex align-items-center gap-1 justify-content-end" href="https://github.com/MohamedO6">GitHub <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="copyright d-flex justify-content-center">
+<p class="text-center">© <span id="year"></span> Mohamed Tamer. All Rights Reserved.</p>
+</div>
+</div>
 </footer>
-
-    </main>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-  <script defer src="assets/js/app.js"></script></body>
+</main>
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+<script defer="" src="assets/js/app.js"></script><script defer="True" src="assets/js/content.js"></script></body>
 </html>

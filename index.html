@@ -1,814 +1,678 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="./assets/images/favicon.svg" type="image/x-icon" />
-    <title>Mohamed Tamer</title>
-	<link href="assets/css/style.css" rel="stylesheet">
-  </head>
-  <body>
-    <!-- go to top -->
-    <button class="go-to-top">
-      <i class="ph-bold ph-arrow-up"></i>
-    </button>
-
-    <!-- loader -->
-    <div class="loader-wrapper">
-      <span class="loader"></span>
-    </div>
-
-  <!-- Header -->
-    <nav class="navbar-top">
-  <div class="navbar-wrapper d-flex align-items-center justify-content-between">
-    <a href="index.html" class="logo d-inline-flex">
-      <img src="./assets/images/logo.png" class="img-fluid" alt="" />
-    </a>
-    <div class="menu-wrapper">
-      <ul class="menu-list d-none d-lg-flex">
-        <li><a href="index.html" class="menu-link">Home</a></li>
-        <li><a href="about-me.html" class="menu-link">About Me</a></li>
-        <li class="submenu">
-          <button>What I Do<i class="ph ph-caret-down"></i></button>
-          <ul class="submenu-dropdown">
-            <li><a class="menu-link dropdown-item" href="services.html">Services</a></li>
-            <li><a class="menu-link dropdown-item" href="service-details.html">Service Details</a></li>
-          </ul>
-        </li>
-        <li class="submenu">
-          <button>Portfolio <i class="ph ph-caret-down"></i></button>
-          <ul class="submenu-dropdown">
-            <li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
-            <li><a class="menu-link dropdown-item" href="portfolio-details.html">Portfolio Details</a></li>
-          </ul>
-        </li>
-        <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
-      </ul>
-    </div>
-    <button class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent"><i class="ph ph-list"></i></button>
-  </div>
-  <div class="mobile-menu d-lg-none">
-    <div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
-      <img src="./assets/images/logo.png" alt="" />
-      <button class="menu-close-btn bg-transparent f-center fs-4"><i class="ph ph-x"></i></button>
-    </div>
-    <ul class="menu-list" id="mobile-menu">
-      <li><a href="index.html" class="menu-link active">Home</a></li>
-      <li><a href="about-me.html" class="menu-link">About Me</a></li>
-      <li class="submenu">
-        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mservice">Service <i class="ph ph-caret-up"></i></button>
-        <div id="mservice" class="collapse" data-bs-parent="#mobile-menu">
-          <ul class="submenu-dropdown">
-            <li><a href="services.html">Services</a></li>
-            <li><a href="service-details.html">Service Details</a></li>
-          </ul>
-        </div>
-      </li>
-      <li class="submenu">
-        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mport">Portfolio <i class="ph ph-caret-up"></i></button>
-        <div id="mport" class="collapse" data-bs-parent="#mobile-menu">
-          <ul class="submenu-dropdown">
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="portfolio-details.html">Portfolio Details</a></li>
-          </ul>
-        </div>
-      </li>
-      <li class="submenu">
-        <button class="collapsed" data-bs-toggle="collapse" data-bs-target="#mblog">Blog <i class="ph ph-caret-up"></i></button>
-        <div id="mblog" class="collapse" data-bs-parent="#mobile-menu">
-          <ul class="submenu-dropdown">
-            <li><a href="blogs.html">Blog</a></li>
-            <li><a href="blog-details.html">Blog Details</a></li>
-          </ul>
-        </div>
-      </li>
-      <li><a href="contact-me.html" class="menu-link">Contact Me</a></li>
-    </ul>
-  </div>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="./assets/images/favicon.svg" rel="shortcut icon" type="image/svg+xml"/>
+<title>Mohamed Tamer | AI Research &amp; Data Analytics</title>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<meta content="Mohamed Tamer: Zewail City engineering undergraduate working on EEG research, machine learning, Arabic NLP, and data analytics. IEEE ZC Student Branch Chairman." name="description"/><meta content="Mohamed Tamer | AI Research &amp; Data Analytics" property="og:title"/><meta content="Mohamed Tamer: Zewail City engineering undergraduate working on EEG research, machine learning, Arabic NLP, and data analytics. IEEE ZC Student Branch Chairman." property="og:description"/><meta content="https://mohamedo6.github.io/Depi_portfolio/assets/images/mohamed-tamer.webp" property="og:image"/><link href="https://mohamedo6.github.io/Depi_portfolio/" rel="canonical"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mohamed Tamer", "url": "https://mohamedo6.github.io/Depi_portfolio/", "image": "https://mohamedo6.github.io/Depi_portfolio/assets/images/mohamed-tamer.webp", "email": "mohammed.tamer06@gmail.com", "jobTitle": "Engineering Undergraduate & AI Researcher", "affiliation": {"@type": "CollegeOrUniversity", "name": "Zewail City of Science and Technology"}, "sameAs": ["https://github.com/MohamedO6", "https://www.linkedin.com/in/mohamed-tamer-562921231/"]}</script></head>
+<body>
+<!-- go to top -->
+<button aria-label="Back to top" class="go-to-top" type="button">
+<i class="ph-bold ph-arrow-up"></i>
+</button>
+<!-- loader -->
+<div class="loader-wrapper">
+<span class="loader"></span>
+</div>
+<!-- Header -->
+<nav class="navbar-top">
+<div class="navbar-wrapper d-flex align-items-center justify-content-between">
+<a class="logo d-inline-flex" href="index.html"><span class="fw-bolder fs-4 text-black">MOHAMED TAMER <span class="text-primary">°</span></span></a>
+<div class="menu-wrapper">
+<ul class="menu-list d-none d-lg-flex">
+<li><a class="menu-link" href="index.html">Home</a></li>
+<li><a class="menu-link" href="about-me.html">About Me</a></li>
+<li class="submenu">
+<button>What I Do<i class="ph ph-caret-down"></i></button>
+<ul class="submenu-dropdown">
+<li><a class="menu-link dropdown-item" href="services.html">What I Do</a></li>
+<li><a class="menu-link dropdown-item" href="service-details.html">My Approach</a></li>
+</ul>
+</li>
+<li class="submenu">
+<button>Portfolio <i class="ph ph-caret-down"></i></button>
+<ul class="submenu-dropdown">
+<li><a class="menu-link dropdown-item" href="portfolio.html">Portfolio</a></li>
+<li><a class="menu-link dropdown-item" href="portfolio-details.html">Project Overview</a></li>
+<li><a class="menu-link dropdown-item" href="blogs.html">Research &amp; Notes</a></li></ul>
+</li>
+<li><a class="menu-link" href="contact-me.html">Contact Me</a></li>
+</ul>
+</div>
+<button aria-label="Open navigation" class="d-lg-none menu-toggle-btn fs-3 f-center bg-transparent" type="button"><i class="ph ph-list"></i></button>
+</div>
+<div class="mobile-menu d-lg-none">
+<div class="d-flex justify-content-between align-items-center gap-2 mb-4 d-lg-none">
+<span class="fw-bolder fs-4">MOHAMED TAMER</span>
+<button aria-label="Close navigation" class="menu-close-btn bg-transparent f-center fs-4" type="button"><i class="ph ph-x"></i></button>
+</div>
+<ul class="menu-list" id="mobile-menu">
+<li><a class="menu-link active" href="index.html">Home</a></li>
+<li><a class="menu-link" href="about-me.html">About Me</a></li>
+<li class="submenu">
+<button class="collapsed" data-bs-target="#mservice" data-bs-toggle="collapse">What I Do <i class="ph ph-caret-up"></i></button>
+<div class="collapse" data-bs-parent="#mobile-menu" id="mservice">
+<ul class="submenu-dropdown">
+<li><a href="services.html">What I Do</a></li>
+<li><a href="service-details.html">My Approach</a></li>
+</ul>
+</div>
+</li>
+<li class="submenu">
+<button class="collapsed" data-bs-target="#mport" data-bs-toggle="collapse">Portfolio <i class="ph ph-caret-up"></i></button>
+<div class="collapse" data-bs-parent="#mobile-menu" id="mport">
+<ul class="submenu-dropdown">
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="portfolio-details.html">Project Overview</a></li>
+</ul>
+</div>
+</li>
+<li class="submenu">
+<button class="collapsed" data-bs-target="#mblog" data-bs-toggle="collapse">Research &amp; Notes <i class="ph ph-caret-up"></i></button>
+<div class="collapse" data-bs-parent="#mobile-menu" id="mblog">
+<ul class="submenu-dropdown">
+<li><a href="blogs.html">Research &amp; Notes</a></li>
+<li><a href="blog-details.html">Research Overview</a></li>
+</ul>
+</div>
+</li>
+<li><a class="menu-link" href="contact-me.html">Contact Me</a></li>
+</ul>
+</div>
 </nav>
-
- <main>
-  <!-- hero  -->
-  <section class="hero pt-120 pb-120">
-    <div class="hero-inner">
-      <div class="bar d-none d-md-flex flex-column justify-content-between gap-4">
-        <div class="d-flex flex-column align-items-center gap-3">
-          <svg xmlns="http://www.w3.org/2000/svg" style="width: 22px" viewBox="0 0 256 256">
-            <rect width="256" height="256" fill="none" />
-            <circle cx="64" cy="48" r="16" />
-            <circle cx="128" cy="48" r="16" />
-            <circle cx="192" cy="48" r="16" />
-            <circle cx="64" cy="104" r="16" />
-            <circle cx="128" cy="104" r="16" />
-            <circle cx="192" cy="104" r="16" />
-            <circle cx="64" cy="160" r="16" />
-            <circle cx="128" cy="160" r="16" />
-            <circle cx="128" cy="216" r="16" />
-            <circle cx="192" cy="160" r="16" />
-          </svg>
-          <a href="tel:+201010692070" class="vertical-text fw-semibold">+201 010 692 070</a>
-        </div>
-        <div class="d-flex flex-column align-items-center gap-3">
-          <p class="vertical-text fw-semibold text-uppercase">Scroll</p>
-          <img src="./assets/images/arrow.png" width="24" alt="" />
-        </div>
-      </div>
-
-      <div class="container flex-grow-1">
-        <div class="row g-4 align-items-center">
-          <div class="col-lg-6">
-            <h5 class="text-uppercase fade_up_anim">
+<main>
+<!-- hero  -->
+<section class="hero pt-120 pb-120">
+<div class="hero-inner">
+<div class="bar d-none d-md-flex flex-column justify-content-between gap-4">
+<div class="d-flex flex-column align-items-center gap-3">
+<svg style="width: 22px" viewbox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<rect fill="none" height="256" width="256"></rect>
+<circle cx="64" cy="48" r="16"></circle>
+<circle cx="128" cy="48" r="16"></circle>
+<circle cx="192" cy="48" r="16"></circle>
+<circle cx="64" cy="104" r="16"></circle>
+<circle cx="128" cy="104" r="16"></circle>
+<circle cx="192" cy="104" r="16"></circle>
+<circle cx="64" cy="160" r="16"></circle>
+<circle cx="128" cy="160" r="16"></circle>
+<circle cx="128" cy="216" r="16"></circle>
+<circle cx="192" cy="160" r="16"></circle>
+</svg>
+<a class="vertical-text fw-semibold" href="tel:+201010692070">+201 010 692 070</a>
+</div>
+<div class="d-flex flex-column align-items-center gap-3">
+<p class="vertical-text fw-semibold text-uppercase">Scroll</p>
+<img alt="" src="./assets/images/arrow.png" width="24"/>
+</div>
+</div>
+<div class="container flex-grow-1">
+<div class="row g-4 align-items-center">
+<div class="col-lg-6">
+<h5 class="text-uppercase fade_up_anim">
               Hello, <span class="text-uppercase text-primary">I'm</span>
-            </h5>
-            <h1 data-delay="0.15" class="display-1 hero-name fade_up_anim">
-              <span class="first">Mohamed</span> <span class="last">Tamer</span>
-            </h1>
-            <h3 data-delay="0.3" class="mb-3 fade_up_anim">
-              AI Researcher &amp; Data Analyst
-            </h3>
-            <p data-delay="0.45" class="mb-3 mb-xl-4 pb-xl-3 fade_up_anim">
-              I am a Communications and Information Engineering student at Zewail City, working on machine learning, EEG research, and data analytics with Python, PyTorch, and Power BI.
-            </p>
-            <div data-delay=".6" class="d-flex flex-wrap align-items-center gap-4 fade_up_anim">
-              <a href="contact-me.html" class="btn btn-primary text-white d-inline-flex">Let’s Connect</a><a href="assets/documents/Mohamed-Tamer-CV.pdf" class="fw-semibold" download>Download CV</a>
-              <div class="ps-4">
-                <h4 class="mb-1">AI &amp; Data</h4>
-                <p>Research &amp; Engineering</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- الصورة -->
-          <div class="col-lg-6 d-flex justify-content-center">
-            <img
-              src="./assets/images/mohamed-tamer.webp"
-              class="img-fluid fade_up_anim hero-img"
-              alt="Mohamed Tamer"
-            />
-          </div>
-        </div>
-      </div>
-
-      <div class="bar d-none d-md-flex flex-column align-items-center justify-content-between gap-4">
-        <p class="vertical-text fw-semibold text-uppercase">Follow Me</p>
-        <img src="./assets/images/arrow.png" width="24" alt="" />
-        <ul class="social-links">
-          <li>
-            <a href="https://www.facebook.com/mohammed.tamer.155813"><i class="ph-fill ph-facebook-logo"></i></a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/mohamed-tamer-562921231/"><i class="ph-fill ph-linkedin-logo"></i></a>
-          </li>
-          <li>
-            <a href="https://github.com/MohamedO6"><i class="ph ph-github-logo"></i></a>
-          </li>
-          <li>
-            <a href="https://www.instagram.com/mohammed_tamer06/"><i class="ph ph-instagram-logo"></i></a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-
-      <!-- video intro -->
-      <section class="video-intro overflow-visible">
-        <div class="video-inner">
-          <div class="container">
-            <div class="intro-content">
-              <div class="fade_up_anim d-flex align-items-center gap-3 justify-content-center mb-4 mb-xl-5">
-                <img src="./assets/images/mohamed-tamer.webp" width="80" height="80" class="img-fluid rounded-circle" alt="" />
-                <div class="intro-content-text">
-                  <h4 class="text-white mb-1">Mohamed Tamer</h4>
-                  <p>Data Analyst</p>
-                </div>
-              </div>
-              <p data-delay=".1" class="fade_up_anim text-center about-me">I’m Mohamed Tamer, an undergraduate researcher and data analyst at Zewail City. My work spans EEG-based deep learning, Arabic legal-text analysis, and interactive Power BI dashboards. I also chair the IEEE Zewail City Student Branch.</p>
-            </div>
-          </div>
-        </div>
-        <div class="watch-video">
-          <a href="https://www.youtube.com/watch?v=yCyE91-D-KI" class="img-wrapper video">
-            <img src="./assets/images/watch-video.png" alt="" />
-            <i class="ph-fill ph-play"></i>
-          </a>
-        </div>
-      </section>
-
-      <!-- digital experience -->
-      <section class="experience pb-120 pt-120 mt-xl-5">
-        <div class="container">
-          <h2 class="title-anim text-center mb-4 mb-xl-5 max-w-700">I craft meaningful data experiences that help brands make smarter decisions.</h2>
-          <div class="card-container">
-            <div class="exp-card-wrapper">
-              <img src="./assets/images/shape-top.png" alt="" />
-              <div class="experience-card">
-                <h6 class="my-4">## 1 ##</h6>
-                <div class="card-inner">
-                  <div class="icon">
-                    <img src="./assets/images/PowerBI.png" width="24" alt="" />
-                  </div>
-                  <p class="percent">90%</p>
-                </div>
-                <h6 class="my-4 d-none d-sm-block">Power BI</h6>
-              </div>
-              <img src="./assets/images/shape-bottom.png" alt="" />
-            </div>
-            <div class="exp-card-wrapper">
-              <img src="./assets/images/shape-top.png" alt="" />
-              <div class="experience-card">
-                <h6 class="my-4">## 1 ##</h6>
-                <div class="card-inner">
-                  <div class="icon">
-                    <img src="./assets/images/python.png" width="32" alt="" />
-                  </div>
-                  <p class="percent">80%</p>
-                </div>
-                <h6 class="my-4 d-none d-sm-block">Python</h6>
-              </div>
-              <img src="./assets/images/shape-bottom.png" alt="" />
-            </div>
-            <div class="exp-card-wrapper">
-              <img src="./assets/images/shape-top.png" alt="" />
-              <div class="experience-card">
-                <h6 class="my-4">## 1 ##</h6>
-                <div class="card-inner">
-                  <div class="icon">
-                    <img src="./assets/images/n8n.png" width="32" alt="" />
-                  </div>
-                  <p class="percent">70%</p>
-                </div>
-                <h6 class="my-4 d-none d-sm-block">n8n</h6>
-              </div>
-              <img src="./assets/images/shape-bottom.png" alt="" />
-            </div>
-            <div class="exp-card-wrapper">
-              <img src="./assets/images/shape-top.png" alt="" />
-              <div class="experience-card">
-                <h6 class="my-4">## 1 ##</h6>
-                <div class="card-inner">
-                  <div class="icon">
-                    <img src="./assets/images/excel.png" width="28" alt="" />
-                  </div>
-                  <p class="percent">85%</p>
-                </div>
-                <h6 class="my-4 d-none d-sm-block">Excel</h6>
-              </div>
-              <img src="./assets/images/shape-bottom.png" alt="" />
-            </div>
-            <div class="exp-card-wrapper">
-              <img src="./assets/images/shape-top.png" alt="" />
-              <div class="experience-card">
-                <h6 class="my-4">## 1 ##</h6>
-                <div class="card-inner">
-                  <div class="icon">
-                    <img src="./assets/images/sql.png" width="32" alt="" />
-                  </div>
-                  <p class="percent">70%</p>
-                </div>
-                <h6 class="my-4 d-none d-sm-block">SQL</h6>
-              </div>
-              <img src="./assets/images/shape-bottom.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Service section -->
-      <section class="service pt-120">
-        <div class="container-black cb-padd">
-          <div class="container overflow-hidden">
-            <div class="d-flex heading justify-content-between align-items-center gap-3">
-              <p class="text-uppercase text-white fw-semibold">(Service we offer)</p>
-              <a href="services.html" class="text-uppercase fw-semibold">Services all <i class="ph ph-arrow-right"></i></a>
-            </div>
-            <div class="service-container position-relative">
-			 <img src="./assets/images/service-img.png" class="service-img d-none d-xl-block img-fluid" alt="" />
-
-              <div data-img="dataanalysis" class="fade_up_anim service d-flex justify-content-between align-items-center">
-                <a href="service-details.html" class="service-left">
-                  <p class="text-white fs-5">I</p>
-                  <h2 class="text-white">Data Analysis</h2>
-                </a>
-                <button>
-                  <i class="ph ph-plus-circle"></i>
-                </button>
-              </div>
-              <div data-img="dashboard" class="fade_up_anim service d-flex justify-content-between align-items-center">
-                <a href="service-details.html" class="service-left">
-                  <p class="text-white fs-5">II</p>
-                  <h2 class="text-white">Power BI Dashboard</h2>
-                </a>
-                <button>
-                  <i class="ph ph-plus-circle"></i>
-                </button>
-              </div>
-              <div data-img="datacleaning" class="fade_up_anim service d-flex justify-content-between align-items-center">
-                <a href="service-details.html" class="service-left">
-                  <p class="text-white fs-5">III</p>
-                  <h2 class="text-white">Data Cleaning</h2>
-                </a>
-                <button>
-                  <i class="ph ph-plus-circle"></i>
-                </button>
-              </div>
-              <div data-img="sql reporting" class="fade_up_anim service d-flex justify-content-between align-items-center">
-                <a href="service-details.html" class="service-left">
-                  <p class="text-white fs-5">IV</p>
-                  <h2 class="text-white">SQL & Database Reporting</h2>
-                </a>
-                <button>
-                  <i class="ph ph-plus-circle"></i>
-                </button>
-              </div>
-              <div data-img="dataanalysis" class="fade_up_anim service d-flex justify-content-between align-items-center">
-                <a href="service-details.html" class="service-left">
-                  <p class="text-white fs-5">V</p>
-                  <h2 class="text-white">Machine Learning &amp; AI</h2>
-                </a>
-                <button>
-                  <i class="ph ph-plus-circle"></i>
-                </button>
-              </div>
-				<div data-img="n8n-workflow" class="fade_up_anim service d-flex justify-content-between align-items-center">
-                <a href="service-details.html" class="service-left">
-                  <p class="text-white fs-5">VI</p>
-                  <h2 class="text-white">Automation</h2>
-                </a>
-                <button>
-                  <i class="ph ph-plus-circle"></i>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- selected projects -->
-      <section class="projects pt-120 pb-120">
-        <div class="swiper project-title">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <h2 class="project-name fw-bolder">This is Mohamed Tamer -&nbsp;</h2>
-            </div>
-            <div class="swiper-slide">
-              <h2 class="project-name fw-bolder">AI Researcher &amp; Data Analyst -&nbsp;</h2>
-            </div>
-            <div class="swiper-slide">
-              <h2 class="project-name fw-bolder">I live in Egypt -&nbsp;</h2>
-            </div>
-          </div>
-        </div>
-        <div class="container pt-120">
-          <div class="d-flex heading justify-content-between align-items-center gap-3">
-            <p class="text-uppercase fw-semibold text-black">(Selected Works)</p>
-            <a href="portfolio.html" class="text-uppercase fw-semibold">See All Projects <i class="ph ph-arrow-right"></i></a>
-          </div>
-          <div class="project-container">
-            <div class="apear-down project-card">
-              <div>
-                <div class="top d-flex justify-content-between gap-2 align-items-center">
-                  <p>08</p>
-                  <div class="line"></div>
-                  <p>2025</p>
-                </div>
-                <a href="projects/restaurant.html" class="img-wrapper">
-                  <img src="./assets/images/restaurant.png" class="img-fluid" alt="" />
-                </a>
-                <h3 class="mb-3">Restaurant Reservation System</h3>
-                <div class="bottom d-flex overflow-hidden">
-                  <div class="tags">
-                    <a href="#" class="tag">Data Structures</a>
-                    <a href="#" class="tag">Object Oriented Programming</a>
-					<a href="#" class="tag">C++</a>
-                  </div>
-                  <a href="projects/restaurant.html" class="arrow">
-                    <div class="inner fs-3">
-                      <i class="ph ph-arrow-up-right"></i>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div data-delay=".2" class="apear-down project-card">
-              <div>
-                <div class="top d-flex justify-content-between gap-2 align-items-center">
-                  <p>04</p>
-                  <div class="line"></div>
-                  <p>2025</p>
-                </div>
-                <a href="projects/river-raid.html" class="img-wrapper">
-                  <img src="./assets/images/river.png" class="img-fluid" alt="" />
-                </a>
-                <h3 class="mb-3">River Raid</h3>
-                <div class="bottom d-flex overflow-hidden">
-                  <div class="tags">
-                    <a href="#" class="tag">Object Oriented Programming</a>
-                    <a href="#" class="tag">C++</a>
-					<a href="#" class="tag">Algorithms</a>
-					<a href="#" class="tag">Game Development</a>
-                  </div>
-                  <a href="projects/river-raid.html" class="arrow">
-                    <div class="inner fs-3">
-                      <i class="ph ph-arrow-up-right"></i>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="apear-down project-card">
-              <div>
-                <div class="top d-flex justify-content-between gap-2 align-items-center">
-                  <p>12</p>
-                  <div class="line"></div>
-                  <p>2024</p>
-                </div>
-                <a href="projects/medical.html" class="img-wrapper">
-                  <img src="./assets/images/medical.jpg" class="img-fluid" alt="" />
-                </a>
-                <h3 class="mb-3">Medical Diagnosis system</h3>
-                <div class="bottom d-flex overflow-hidden">
-                  <div class="tags">
-                    <a href="#" class="tag">Algorithms</a>
-                    <a href="#" class="tag">Python</a>
-					<a href="#" class="tag">Procedural Programming</a>
-					<a href="#" class="tag">Medical Field</a>
-
-                  </div>
-                  <a href="projects/medical.html" class="arrow">
-                    <div class="inner fs-3">
-                      <i class="ph ph-arrow-up-right"></i>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div data-delay=".2" class="apear-down project-card">
-              <div>
-                <div class="top d-flex justify-content-between gap-2 align-items-center">
-                  <p>05</p>
-                  <div class="line"></div>
-                  <p>2023</p>
-                </div>
-                <a href="projects/green-grow.html" class="img-wrapper">
-                  <img src="./assets/images/iot.jpg" class="img-fluid" alt="" />
-                </a>
-                <h3 class="mb-3">Smart Agricultural feedback control system</h3>
-                <div class="bottom d-flex overflow-hidden">
-                  <div class="tags">
-                    <a href="#" class="tag">Agriculture</a>
-                    <a href="#" class="tag">Arduino</a>
-					<a href="#" class="tag">IoT</a>
-					<a href="#" class="tag">Embedded Systems</a>
-                  </div>
-                  <a href="projects/green-grow.html" class="arrow">
-                    <div class="inner fs-3">
-                      <i class="ph ph-arrow-up-right"></i>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="apear-down project-card">
-              <div>
-                <div class="top d-flex justify-content-between gap-2 align-items-center">
-                  <p>05</p>
-                  <div class="line"></div>
-                  <p>2022</p>
-                </div>
-                <a href="projects/agriculture.html" class="img-wrapper">
-                  <img src="./assets/images/agriculture.jpg" class="img-fluid" alt="" />
-                </a>
-                <h3 class="mb-3">Into an AI Agricultural Future</h3>
-                <div class="bottom d-flex overflow-hidden">
-                  <div class="tags">
-                    <a href="#" class="tag">Agriculture</a>
-                    <a href="#" class="tag">Renewable Energy</a>
-					<a href="#" class="tag">Fertilizers</a>
-					<a href="#" class="tag">Arduino</a>
-					<a href="#" class="tag">IoT</a>
-                  </div>
-                  <a href="projects/agriculture.html" class="arrow">
-                    <div class="inner fs-3">
-                      <i class="ph ph-arrow-up-right"></i>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div data-delay=".2" class="apear-down project-card">
-              <div>
-                <div class="top d-flex justify-content-between gap-2 align-items-center">
-                  <p>02</p>
-                  <div class="line"></div>
-                  <p>2023</p>
-                </div>
-                <a href="projects/beet-water.html" class="img-wrapper">
-                  <img src="./assets/images/beet.jpg" class="img-fluid" alt="" />
-                </a>
-                <h3 class="mb-3">Beet Water Purification System</h3>
-                <div class="bottom d-flex overflow-hidden">
-                  <div class="tags">
-                    <a href="#" class="tag">Agriculture</a>
-                    <a href="#" class="tag">Water Purification</a>
-					<a href="#" class="tag">Pollution</a>
-                    <a href="#" class="tag">Total Dissolved Salts (TDS)</a>
-                  </div>
-                  <a href="projects/beet-water.html" class="arrow">
-                    <div class="inner fs-3">
-                      <i class="ph ph-arrow-up-right"></i>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- experience -->
-      <section class="experience">
-        <div class="container-black">
-          <div class="container">
-<img src="./assets/images/mohamed-tamer.webp" 
-     class="fade_up_anim rounded-circle mx-auto mb-4 d-block" 
-     alt="" 
-     style="width:120px; height:120px; object-fit:cover;" />
-			  <p data-delay=".2" class="fade_up_anim text-center text-white fw-bolder fs-1 pb-120 exp-heading">Mohamed is one of the most talented and visionary people I’ve ever worked with. His creativity, leadership, and analytical thinking make every project better.
-.</p>
-            <div class="row align-items-center">
-              <div class="col-lg-6 col-xl-5">
-                <img src="./assets/images/experience.png" class="img-fluid" alt="" />
-              </div>
-              <div class="col-lg-6 offset-xl-1" id="exp-accordion">
-                <div class="experience-item">
-                  <div data-bs-toggle="collapse" data-bs-target="#exp" class="top">
-                    <h4 class="text-white">My Experience</h4>
-                    <button class="bg-transparent fs-4 border-0 f-center text-white">
-                      <i class="ph ph-plus"></i>
-                      <i class="ph ph-minus"></i>
-                    </button>
-                  </div>
-                  <div id="exp" class="exp-body collapse show" data-bs-parent="#exp-accordion">
-                    <div class="single-experience">
-                      <div class="inner-card">
-                        <span>2023 - Present</span>
-                        <div>
-                          <h4 class="text-white fw-bold mb-2">Chief Community Officer</h4>
-                          <p>SBS (Shbab Btsad Shbab)</p>
-                        </div>
-                      </div>
-                      <div class="inner-card">
-                        <span>2024 - Present</span>
-                        <div>
-                          <h4 class="text-white fw-bold mb-2">Data Analyst</h4>
-                        </div>
-						  </div>
-						<div class="inner-card">
-                        <span>2025 - Present</span>
-                        <div>
-                          <h4 class="text-white fw-bold mb-2">IEEE Zewail City Chairman</h4>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="experience-item">
-                  <div data-bs-toggle="collapse" data-bs-target="#edu" class="top collapsed">
-                    <h4 class="text-white">My Education</h4>
-                    <button class="bg-transparent fs-4 border-0 f-center text-white">
-                      <i class="ph ph-plus"></i>
-                      <i class="ph ph-minus"></i>
-                    </button>
-                  </div>
-                  <div id="edu" class="exp-body collapse" data-bs-parent="#exp-accordion">
-                    <div class="single-experience">
-                      <div class="inner-card">
-                        <span>2024 - 2028</span>
-                        <div>
-                          <h4 class="text-white fw-bold mb-2">B.Sc. Communications &amp; Information Engineering</h4>
-                          <p>Zewail City of Science and Technology</p>
-                        </div>
-                      </div>
-                      <div class="inner-card">
-                        <span>2021 - 2024</span>
-                        <div>
-                          <h4 class="text-white fw-bold mb-2">High School</h4>
-                          <p>Sharkya STEM School</p>
-                        </div>
-                      </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- clients review -->
-      <section class="clients pt-120 pb-120">
-        <div class="container">
-          <h2 class="title-anim text-center mb-4 mb-xl-5 pb-3 display-3 fw-bolder">I’ve been lucky to work with some amazing people who’ve seen my journey up close. Their kind words remind me why I love what I do.</h2>
-          <div class="reviews" id="review-accordion">
-            <div class="apear-down review">
-              <span class="d-inline-block me-2 me-xxl-4">I</span>
-              <div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
-                <img src="./assets/images/client-1.png" class="client-img flex-shrink-0" alt="" />
-                <div>
-                  <div id="client1" class="collapse show" data-bs-parent="#review-accordion">
-                    <div class="mb-4">
-                      <img src="./assets/images/quote.png" class="mb-3" alt="" />
-                      <p class="fw-semibold h4">I’ve known Mohamed for five years, and I can say he’s one of the most driven and talented people I’ve met. Whether it’s design, development, or strategy — he always finds a way to make things special.</p>
-                    </div>
-                  </div>
-                  <div>
-                    <h3 class="fw-bold mb-2">Mohamed Awad</h3>
-                    <p>Engineering Student At E-Just</p>
-                  </div>
-                </div>
-              </div>
-
-              <button class="bg-transparent border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-toggle="collapse" data-bs-target="#client1">
-                <span class="close">Close</span>
-                <span class="read">Read Review</span>
-                <i class="ph ph-arrow-up"></i>
-              </button>
-            </div>
-            <div class="apear-down review">
-              <span class="d-inline-block me-2 me-xxl-4">I</span>
-              <div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
-                <img src="./assets/images/client-2.png" class="client-img flex-shrink-0" alt="" />
-                <div>
-                  <div id="client2" class="collapse" data-bs-parent="#review-accordion">
-                    <div class="mb-4">
-                      <img src="./assets/images/quote.png" class="mb-3" alt="" />
-                      <p class="fw-semibold h4">Mohamed has a rare mix of creativity and leadership. He doesn’t just design or code; he builds experiences that make sense and feel right. Everyone who works with him ends up learning something new.</p>
-                    </div>
-                  </div>
-                  <div>
-                    <h3 class="fw-bold mb-2">Essam Mohamed</h3>
-                    <p>Engineering Student At E-Just</p>
-                  </div>
-                </div>
-              </div>
-
-              <button class="bg-transparent collapsed border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-toggle="collapse" data-bs-target="#client2">
-                <span class="close">Close</span>
-                <span class="read">Read Review</span>
-                <i class="ph ph-arrow-up"></i>
-              </button>
-            </div>
-            <div class="apear-down review">
-              <span class="d-inline-block me-2 me-xxl-4">I</span>
-              <div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
-                <img src="./assets/images/client-3.png" class="client-img flex-shrink-0" alt="" />
-                <div>
-                  <div id="client3" class="collapse" data-bs-parent="#review-accordion">
-                    <div class="mb-4">
-                      <img src="./assets/images/quote.png" class="mb-3" alt="" />
-                      <p class="fw-semibold h4">Working with Mohamed was honestly inspiring. He’s one of those people who never settle for average, always thinking differently, always pushing ideas further. You can tell he really loves what he does.</p>
-                    </div>
-                  </div>
-                  <div>
-                    <h3 class="fw-bold mb-2">Mazen Adel</h3>
-                    <p>Engineering Student at Zewail City</p>
-                  </div>
-                </div>
-              </div>
-
-              <button class="bg-transparent collapsed border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-toggle="collapse" data-bs-target="#client3">
-                <span class="close">Close</span>
-                <span class="read">Read Review</span>
-                <i class="ph ph-arrow-up"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- global clients -->
-      <section class="global-client">
-        <div class="container-black">
-          <h3 class="text-center text-white mb-4 mb-xl-5 pb-1 pb-xl-3 title-anim">The Stack Behind My Creations</h3>
-          <div class="brand-container">
-            <div class="container">
-              <div class="swiper brand-slider">
-                <div class="swiper-wrapper">
-                  <div class="swiper-slide">
-                    <div class="brand-logo">
-                      <img src="./assets/images/brand-1.png" alt="" />
-                    </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="brand-logo">
-                      <img src="./assets/images/brand-2.png" alt="" />
-                    </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="brand-logo">
-                      <img src="./assets/images/brand-3.png" alt="" />
-                    </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="brand-logo">
-                      <img src="./assets/images/brand-4.png" alt="" />
-                    </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="brand-logo">
-                      <img src="./assets/images/brand-5.png" alt="" />
-                    </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="brand-logo">
-                      <img src="./assets/images/brand-2.png" alt="" />
-                    </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="brand-logo">
-                      <img src="./assets/images/brand-3.png" alt="" />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      <!-- footer -->
-      <footer class="footer pt-120">
-  <div class="container">
-    <h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
-      Reach out and <br />
+</h5>
+<h1 class="display-1 hero-name fade_up_anim" data-delay="0.15">
+<span class="first">Mohamed</span> <span class="last">Tamer</span>
+</h1>
+<h3 class="mb-3 fade_up_anim" data-delay="0.3">AI Researcher &amp; Data Analyst</h3>
+<p class="mb-3 mb-xl-4 pb-xl-3 fade_up_anim" data-delay="0.45">I’m an engineering undergraduate at Zewail City, building machine-learning models, researching EEG, and turning data into clear insights.</p>
+<div class="d-flex flex-wrap align-items-center gap-4 fade_up_anim" data-delay=".6">
+<a class="btn btn-primary text-white d-inline-flex" href="contact-me.html">Let’s Connect</a><a class="fw-semibold" download="" href="assets/documents/Mohamed-Tamer-CV.pdf">Download CV</a>
+<div class="ps-4">
+<h4 class="mb-1">3.89 / 4.0</h4>
+<p>University GPA · rounded</p>
+</div>
+</div>
+</div>
+<!-- الصورة -->
+<div class="col-lg-6 d-flex justify-content-center">
+<img alt="Mohamed Tamer" class="img-fluid fade_up_anim hero-img" src="./assets/images/mohamed-tamer.webp"/>
+</div>
+</div>
+</div>
+<div class="bar d-none d-md-flex flex-column align-items-center justify-content-between gap-4">
+<p class="vertical-text fw-semibold text-uppercase">Follow Me</p>
+<img alt="" src="./assets/images/arrow.png" width="24"/>
+<ul class="social-links">
+<li>
+<a href="https://www.facebook.com/mohammed.tamer.155813"><i class="ph-fill ph-facebook-logo"></i></a>
+</li>
+<li>
+<a href="https://www.linkedin.com/in/mohamed-tamer-562921231/" rel="noopener noreferrer"><i class="ph-fill ph-linkedin-logo"></i></a>
+</li>
+<li>
+<a href="https://github.com/MohamedO6" rel="noopener noreferrer"><i class="ph ph-github-logo"></i></a>
+</li>
+<li>
+<a href="https://www.instagram.com/mohammed_tamer06/"><i class="ph ph-instagram-logo"></i></a>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- video intro -->
+<section class="video-intro overflow-visible">
+<div class="video-inner">
+<div class="container">
+<div class="intro-content">
+<div class="fade_up_anim d-flex align-items-center gap-3 justify-content-center mb-4 mb-xl-5">
+<img alt="Mohamed Tamer" class="img-fluid rounded-circle" height="80" src="./assets/images/mohamed-tamer.webp" width="80"/>
+<div class="intro-content-text">
+<h4 class="text-white mb-1">Mohamed Tamer</h4>
+<p>Engineering undergraduate · Zewail City</p>
+</div>
+</div>
+<p class="fade_up_anim text-center about-me" data-delay=".1">My work connects deep learning, signal processing, and practical applications. I co-lead EEG research, fine-tune language models for legal text, and build data-analysis workflows with Python and Power BI.</p>
+</div>
+</div>
+</div>
+<div class="watch-video">
+<a aria-label="Open Mohamed Tamer’s CV" class="img-wrapper" href="assets/documents/Mohamed-Tamer-CV.pdf" target="_blank">
+<img alt="View my CV" src="./assets/images/cv-ring.svg"/>
+<i class="ph ph-file-pdf"></i>
+</a>
+</div>
+</section>
+<!-- digital experience -->
+<section class="experience pb-120 pt-120 mt-xl-5">
+<div class="container">
+<h2 class="title-anim text-center mb-4 mb-xl-5 max-w-700">I build models, analyze data, and test ideas against real problems.</h2>
+<div class="card-container">
+<div class="exp-card-wrapper">
+<img alt="" src="./assets/images/shape-top.png"/>
+<div class="experience-card">
+<h6 class="my-4">Python</h6>
+<div class="card-inner">
+<div class="icon">
+<img alt="Python" src="assets/images/python.png" width="24"/>
+</div>
+<p class="percent">ML</p>
+</div>
+<h6 class="my-4 d-none d-sm-block">Machine Learning</h6>
+</div>
+<img alt="" src="./assets/images/shape-bottom.png"/>
+</div>
+<div class="exp-card-wrapper">
+<img alt="" src="./assets/images/shape-top.png"/>
+<div class="experience-card">
+<h6 class="my-4">PyTorch</h6>
+<div class="card-inner">
+<div class="icon">
+<img alt="PyTorch" src="assets/images/python.png" width="32"/>
+</div>
+<p class="percent">DL</p>
+</div>
+<h6 class="my-4 d-none d-sm-block">Deep Learning</h6>
+</div>
+<img alt="" src="./assets/images/shape-bottom.png"/>
+</div>
+<div class="exp-card-wrapper">
+<img alt="" src="./assets/images/shape-top.png"/>
+<div class="experience-card">
+<h6 class="my-4">Transformers</h6>
+<div class="card-inner">
+<div class="icon">
+<img alt="Transformers" src="assets/images/python.png" width="32"/>
+</div>
+<p class="percent">NLP</p>
+</div>
+<h6 class="my-4 d-none d-sm-block">Language Models</h6>
+</div>
+<img alt="" src="./assets/images/shape-bottom.png"/>
+</div>
+<div class="exp-card-wrapper">
+<img alt="" src="./assets/images/shape-top.png"/>
+<div class="experience-card">
+<h6 class="my-4">Power BI</h6>
+<div class="card-inner">
+<div class="icon">
+<img alt="Power BI" src="assets/images/PowerBI.png" width="28"/>
+</div>
+<p class="percent">BI</p>
+</div>
+<h6 class="my-4 d-none d-sm-block">Data Analytics</h6>
+</div>
+<img alt="" src="./assets/images/shape-bottom.png"/>
+</div>
+<div class="exp-card-wrapper">
+<img alt="" src="./assets/images/shape-top.png"/>
+<div class="experience-card">
+<h6 class="my-4">SQL</h6>
+<div class="card-inner">
+<div class="icon">
+<img alt="SQL" src="assets/images/sql.png" width="32"/>
+</div>
+<p class="percent">SQL</p>
+</div>
+<h6 class="my-4 d-none d-sm-block">Data &amp; Reporting</h6>
+</div>
+<img alt="" src="./assets/images/shape-bottom.png"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Service section -->
+<section class="service pt-120">
+<div class="container-black cb-padd">
+<div class="container overflow-hidden">
+<div class="d-flex heading justify-content-between align-items-center gap-3">
+<p class="text-uppercase text-white fw-semibold">(What I Do)</p>
+<a class="text-uppercase fw-semibold" href="services.html">Explore My Capabilities <i class="ph ph-arrow-right"></i></a>
+</div>
+<div class="service-container position-relative">
+<img alt="Data analysis illustration" class="service-img d-none d-xl-block img-fluid" src="./assets/images/dataanalysis.png" style="pointer-events:none"/>
+<div class="fade_up_anim service d-flex justify-content-between align-items-center" data-img="dataanalysis">
+<a class="service-left" href="service-details.html#data">
+<p class="text-white fs-5">I</p>
+<h2 class="text-white">Data Analysis</h2>
+</a>
+<button aria-label="Read about Data Analysis" data-open-link="service-details.html#data" type="button">
+<i class="ph ph-plus-circle"></i>
+</button>
+</div>
+<div class="fade_up_anim service d-flex justify-content-between align-items-center" data-img="dashboard">
+<a class="service-left" href="service-details.html#powerbi">
+<p class="text-white fs-5">II</p>
+<h2 class="text-white">Power BI Dashboards</h2>
+</a>
+<button aria-label="Read about Power BI Dashboards" data-open-link="service-details.html#powerbi" type="button">
+<i class="ph ph-plus-circle"></i>
+</button>
+</div>
+<div class="fade_up_anim service d-flex justify-content-between align-items-center" data-img="dataanalysis">
+<a class="service-left" href="service-details.html#ml">
+<p class="text-white fs-5">III</p>
+<h2 class="text-white">Machine Learning</h2>
+</a>
+<button aria-label="Read about Machine Learning" data-open-link="service-details.html#ml" type="button">
+<i class="ph ph-plus-circle"></i>
+</button>
+</div>
+<div class="fade_up_anim service d-flex justify-content-between align-items-center" data-img="dataanalysis">
+<a class="service-left" href="service-details.html#nlp">
+<p class="text-white fs-5">IV</p>
+<h2 class="text-white">NLP &amp; Language Models</h2>
+</a>
+<button aria-label="Read about NLP &amp; Language Models" data-open-link="service-details.html#nlp" type="button">
+<i class="ph ph-plus-circle"></i>
+</button>
+</div>
+<div class="fade_up_anim service d-flex justify-content-between align-items-center" data-img="datacleaning">
+<a class="service-left" href="service-details.html#eeg">
+<p class="text-white fs-5">V</p>
+<h2 class="text-white">EEG &amp; Signal Processing</h2>
+</a>
+<button aria-label="Read about EEG &amp; Signal Processing" data-open-link="service-details.html#eeg" type="button">
+<i class="ph ph-plus-circle"></i>
+</button>
+</div>
+<div class="fade_up_anim service d-flex justify-content-between align-items-center" data-img="sql reporting">
+<a class="service-left" href="service-details.html#software">
+<p class="text-white fs-5">VI</p>
+<h2 class="text-white">Python, SQL &amp; C++</h2>
+</a>
+<button aria-label="Read about Python, SQL &amp; C++" data-open-link="service-details.html#software" type="button">
+<i class="ph ph-plus-circle"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- selected projects -->
+<section class="projects pt-120 pb-120">
+<div class="swiper project-title">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<h2 class="project-name fw-bolder">Machine Learning &amp; Research —</h2>
+</div>
+<div class="swiper-slide">
+<h2 class="project-name fw-bolder">Ideas into Working Projects —</h2>
+</div>
+<div class="swiper-slide">
+<h2 class="project-name fw-bolder">Built with Curiosity —</h2>
+</div>
+</div>
+</div>
+<div class="container pt-120">
+<div class="d-flex heading justify-content-between align-items-center gap-3">
+<p class="text-uppercase fw-semibold text-black">(Selected Works)</p>
+<a class="text-uppercase fw-semibold" href="portfolio.html">See All Projects <i class="ph ph-arrow-right"></i></a>
+</div>
+<div class="project-container"><div class="apear-down project-card">
+<div>
+<div class="top d-flex justify-content-between gap-2 align-items-center">
+<p>Deep learning</p>
+<div class="line"></div>
+<p>2026</p>
+</div>
+<a aria-label="View GeoTokNet" class="img-wrapper" href="projects/geotoknet.html">
+<img alt="GeoTokNet — schematic illustration" class="img-fluid" src="./assets/images/geotoknet-cover.svg"/>
+</a>
+<h3 class="mb-3">GeoTokNet</h3>
+<div class="bottom d-flex overflow-hidden">
+<div class="tags"><a class="tag" href="projects/geotoknet.html">PyTorch</a><a class="tag" href="projects/geotoknet.html">EEG</a><a class="tag" href="projects/geotoknet.html">Research</a></div>
+<a aria-label="View GeoTokNet" class="arrow" href="projects/geotoknet.html">
+<div class="inner fs-3">
+<i class="ph ph-arrow-up-right"></i>
+</div>
+</a>
+</div>
+</div>
+</div><div class="apear-down project-card" data-delay=".2">
+<div>
+<div class="top d-flex justify-content-between gap-2 align-items-center">
+<p>Natural language processing</p>
+<div class="line"></div>
+<p>2026</p>
+</div>
+<a aria-label="View Metr" class="img-wrapper" href="projects/metr.html">
+<img alt="Metr — schematic illustration" class="img-fluid" src="./assets/images/metr-cover.svg"/>
+</a>
+<h3 class="mb-3">Metr</h3>
+<div class="bottom d-flex overflow-hidden">
+<div class="tags"><a class="tag" href="projects/metr.html">NLP</a><a class="tag" href="projects/metr.html">Transformers</a><a class="tag" href="projects/metr.html">RAG</a></div>
+<a aria-label="View Metr" class="arrow" href="projects/metr.html">
+<div class="inner fs-3">
+<i class="ph ph-arrow-up-right"></i>
+</div>
+</a>
+</div>
+</div>
+</div><div class="apear-down project-card">
+<div>
+<div class="top d-flex justify-content-between gap-2 align-items-center">
+<p>Business intelligence</p>
+<div class="line"></div>
+<p>2025 — 2026</p>
+</div>
+<a aria-label="View Data Analytics &amp; Power BI" class="img-wrapper" href="projects/analytics.html">
+<img alt="Data Analytics &amp; Power BI — schematic illustration" class="img-fluid" src="./assets/images/analytics-cover.svg"/>
+</a>
+<h3 class="mb-3">Data Analytics &amp; Power BI</h3>
+<div class="bottom d-flex overflow-hidden">
+<div class="tags"><a class="tag" href="projects/analytics.html">Power BI</a><a class="tag" href="projects/analytics.html">Python</a><a class="tag" href="projects/analytics.html">SQL</a></div>
+<a aria-label="View Data Analytics &amp; Power BI" class="arrow" href="projects/analytics.html">
+<div class="inner fs-3">
+<i class="ph ph-arrow-up-right"></i>
+</div>
+</a>
+</div>
+</div>
+</div><div class="apear-down project-card" data-delay=".2">
+<div>
+<div class="top d-flex justify-content-between gap-2 align-items-center">
+<p>Assistive technology</p>
+<div class="line"></div>
+<p>Oct 2023 — Feb 2024</p>
+</div>
+<a aria-label="View Smart wheelchair" class="img-wrapper" href="projects/wheelchair.html">
+<img alt="Smart wheelchair — schematic illustration" class="img-fluid" src="./assets/images/wheelchair-cover.svg"/>
+</a>
+<h3 class="mb-3">Smart wheelchair</h3>
+<div class="bottom d-flex overflow-hidden">
+<div class="tags"><a class="tag" href="projects/wheelchair.html">Robotics</a><a class="tag" href="projects/wheelchair.html">SLAM</a><a class="tag" href="projects/wheelchair.html">Assistive Tech</a></div>
+<a aria-label="View Smart wheelchair" class="arrow" href="projects/wheelchair.html">
+<div class="inner fs-3">
+<i class="ph ph-arrow-up-right"></i>
+</div>
+</a>
+</div>
+</div>
+</div><div class="apear-down project-card">
+<div>
+<div class="top d-flex justify-content-between gap-2 align-items-center">
+<p>IoT</p>
+<div class="line"></div>
+<p>Feb — Jun 2023</p>
+</div>
+<a aria-label="View Green Grow" class="img-wrapper" href="projects/green-grow.html">
+<img alt="Green Grow — project image" class="img-fluid" src="./assets/images/iot.jpg"/>
+</a>
+<h3 class="mb-3">Green Grow</h3>
+<div class="bottom d-flex overflow-hidden">
+<div class="tags"><a class="tag" href="projects/green-grow.html">IoT</a><a class="tag" href="projects/green-grow.html">Arduino</a><a class="tag" href="projects/green-grow.html">Feedback Control</a></div>
+<a aria-label="View Green Grow" class="arrow" href="projects/green-grow.html">
+<div class="inner fs-3">
+<i class="ph ph-arrow-up-right"></i>
+</div>
+</a>
+</div>
+</div>
+</div><div class="apear-down project-card" data-delay=".2">
+<div>
+<div class="top d-flex justify-content-between gap-2 align-items-center">
+<p>Software engineering</p>
+<div class="line"></div>
+<p>Apr 2025</p>
+</div>
+<a aria-label="View River Raid" class="img-wrapper" href="projects/river-raid.html">
+<img alt="River Raid — project image" class="img-fluid" src="./assets/images/river.png"/>
+</a>
+<h3 class="mb-3">River Raid</h3>
+<div class="bottom d-flex overflow-hidden">
+<div class="tags"><a class="tag" href="projects/river-raid.html">C++</a><a class="tag" href="projects/river-raid.html">OOP</a><a class="tag" href="projects/river-raid.html">Game Development</a></div>
+<a aria-label="View River Raid" class="arrow" href="projects/river-raid.html">
+<div class="inner fs-3">
+<i class="ph ph-arrow-up-right"></i>
+</div>
+</a>
+</div>
+</div>
+</div></div>
+</div>
+</section>
+<!-- experience -->
+<section class="experience">
+<div class="container-black">
+<div class="container">
+<img alt="Mohamed Tamer" class="fade_up_anim rounded-circle mx-auto mb-4 d-block" src="./assets/images/mohamed-tamer.webp" style="width:120px; height:120px; object-fit:cover;"/>
+<p class="fade_up_anim text-center text-white fw-bolder fs-1 pb-120 exp-heading" data-delay=".2">From a research question to a working model — with careful experiments, clear analysis, and teamwork.</p>
+<div class="row align-items-center">
+<div class="col-lg-6 col-xl-5">
+<img alt="" class="img-fluid" src="./assets/images/experience.png"/>
+</div>
+<div class="col-lg-6 offset-xl-1" id="exp-accordion">
+<div class="experience-item">
+<div class="top" data-bs-target="#exp" data-bs-toggle="collapse">
+<h4 class="text-white">Research &amp; Leadership</h4>
+<button class="bg-transparent fs-4 border-0 f-center text-white">
+<i class="ph ph-plus"></i>
+<i class="ph ph-minus"></i>
+</button>
+</div>
+<div class="exp-body collapse show" data-bs-parent="#exp-accordion" id="exp">
+<div class="single-experience"><div class="inner-card"><span>2026 — Present</span><div><h4 class="text-white fw-bold mb-2">Undergraduate Research Co-Lead</h4><p>GeoTokNet · Zewail City · Supervised by Dr. Mohamed Maher Ata</p></div></div><div class="inner-card"><span>2026 — Present</span><div><h4 class="text-white fw-bold mb-2">Student Branch Chairman</h4><p>IEEE Zewail City · Technical, educational, and outreach activities</p></div></div><div class="inner-card"><span>Jun 2023 — Present</span><div><h4 class="text-white fw-bold mb-2">Chief Community Officer</h4><p>SBS · Student opportunities and community operations</p></div></div><div class="inner-card"><span>Nov 2022 — Present</span><div><h4 class="text-white fw-bold mb-2">Education Ambassador</h4><p>OBM Education · Connecting students and institutions</p></div></div></div>
+</div>
+</div>
+<div class="experience-item">
+<div class="top collapsed" data-bs-target="#edu" data-bs-toggle="collapse">
+<h4 class="text-white">Education &amp; Training</h4>
+<button class="bg-transparent fs-4 border-0 f-center text-white">
+<i class="ph ph-plus"></i>
+<i class="ph ph-minus"></i>
+</button>
+</div>
+<div class="exp-body collapse" data-bs-parent="#exp-accordion" id="edu">
+<div class="single-experience"><div class="inner-card"><span>Sep 2024 — Expected 2028</span><div><h4 class="text-white fw-bold mb-2">B.Sc. Communications &amp; Information Engineering</h4><p>Zewail City · GPA 3.8875/4.0 · USAID full scholarship</p></div></div><div class="inner-card"><span>2026 — Present</span><div><h4 class="text-white fw-bold mb-2">Artificial Intelligence Track</h4><p>Samsung Innovation Campus · ML, deep learning, NLP, time series, and MLOps</p></div></div><div class="inner-card"><span>Aug — Sep 2025</span><div><h4 class="text-white fw-bold mb-2">Machine Learning Training</h4><p>NTI with ITIDA · 120 hours: 90 technical and 30 labor-market skills</p></div></div><div class="inner-card"><span>Jun — Dec 2025</span><div><h4 class="text-white fw-bold mb-2">Microsoft Power BI Track</h4><p>DEPI · Power Query, data modeling, DAX, and dashboard development</p></div></div><div class="inner-card"><span>2021 — 2024</span><div><h4 class="text-white fw-bold mb-2">STEM High School Diploma</h4><p>Sharkya STEM School · Grade 12 GPA 4.0/4.0</p></div></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></section>
+<!-- clients review -->
+<section class="clients pt-120 pb-120">
+<div class="container">
+<h2 class="title-anim text-center mb-4 mb-xl-5 pb-3 display-3 fw-bolder">Leadership beyond the code.</h2>
+<div class="reviews" id="review-accordion">
+<div class="apear-down review">
+<span class="d-inline-block me-2 me-xxl-4">I</span>
+<div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
+<img alt="IEEE Zewail City text badge" class="client-img flex-shrink-0" src="assets/images/ieee-label.svg"/>
+<div>
+<div class="collapse show" data-bs-parent="#review-accordion" id="client1">
+<div class="mb-4">
+<p class="fw-semibold h4">I lead the branch’s officers and members and oversee technical, educational, and outreach activities at Zewail City.</p>
+</div>
+</div>
+<div>
+<h3 class="fw-bold mb-2">IEEE Zewail City</h3>
+<p>Student Branch Chairman · 2026–Present</p>
+</div>
+</div>
+</div>
+<button class="bg-transparent border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-target="#client1" data-bs-toggle="collapse">
+<span class="close">Close</span>
+<span class="read">Read More</span>
+<i class="ph ph-arrow-up"></i>
+</button>
+</div>
+<div class="apear-down review">
+<span class="d-inline-block me-2 me-xxl-4">I</span>
+<div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
+<img alt="SBS text badge" class="client-img flex-shrink-0" src="assets/images/sbs-label.svg"/>
+<div>
+<div class="collapse" data-bs-parent="#review-accordion" id="client2">
+<div class="mb-4">
+<p class="fw-semibold h4">I lead community operations and coordinate teams that source, review, and publish scholarships, internships, and development opportunities for students.</p>
+</div>
+</div>
+<div>
+<h3 class="fw-bold mb-2">SBS</h3>
+<p>Chief Community Officer · Jun 2023–Present</p>
+</div>
+</div>
+</div>
+<button class="bg-transparent collapsed border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-target="#client2" data-bs-toggle="collapse">
+<span class="close">Close</span>
+<span class="read">Read More</span>
+<i class="ph ph-arrow-up"></i>
+</button>
+</div>
+<div class="apear-down review">
+<span class="d-inline-block me-2 me-xxl-4">I</span>
+<div class="d-flex gap-3 gap-lg-4 flex-wrap flex-md-nowrap gap-xxl-5 flex-grow-1 align-items-center">
+<img alt="OBM Education text badge" class="client-img flex-shrink-0" src="assets/images/obm-label.svg"/>
+<div>
+<div class="collapse" data-bs-parent="#review-accordion" id="client3">
+<div class="mb-4">
+<p class="fw-semibold h4">As one of 310 education ambassadors, I connect students with educational institutions, businesses, and opportunities for development.</p>
+</div>
+</div>
+<div>
+<h3 class="fw-bold mb-2">OBM Education</h3>
+<p>Education Ambassador · Nov 2022–Present</p>
+</div>
+</div>
+</div>
+<button class="bg-transparent collapsed border-0 flex-shrink-0 f-center gap-1 fs-6" data-bs-target="#client3" data-bs-toggle="collapse">
+<span class="close">Close</span>
+<span class="read">Read More</span>
+<i class="ph ph-arrow-up"></i>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- global clients -->
+<section class="global-client">
+<div class="container-black">
+<h3 class="text-center text-white mb-4 mb-xl-5 pb-1 pb-xl-3 title-anim">The tools behind my work</h3>
+<div class="brand-container">
+<div class="container">
+<div class="swiper brand-slider">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<div class="brand-logo">
+<img alt="Python" src="assets/images/stack-0.svg"/>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<img alt="PyTorch" src="assets/images/stack-1.svg"/>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<img alt="Transformers" src="assets/images/stack-2.svg"/>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<img alt="Power BI" src="assets/images/stack-3.svg"/>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<img alt="SQL" src="assets/images/stack-4.svg"/>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<img alt="MNE-Python" src="assets/images/stack-5.svg"/>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<img alt="MLflow" src="assets/images/stack-6.svg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- footer -->
+<footer class="footer pt-120">
+<div class="container">
+<h2 class="title-anim display-3 text-center text-white fw-bolder mb-30">
+      Reach out and <br/>
       let's create something great together
     </h2>
-    <a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
-    <div class="pb-120 d-flex justify-content-center">
-      <a href="contact-me.html" class="connect">
-        <span class="fs-4 fw-semibold z-3">Connect Me</span>
-        <i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
-        <div class="ball"></div>
-      </a>
-    </div>
-    <div class="row">
-      <div class="col-md-6 px-md-0">
-        <div class="footer-box border-start-0 border-bottom-0 apear-down">
-          <p class="text-uppercase">phone</p>
-          <a href="tel:+201010692070">+201 010 692 070</a>
-        </div>
-        <div class="footer-box border-start-0 border-bottom-0 apear-down">
-          <p class="text-uppercase">email</p>
-          <a href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
-        </div>
-      </div>
-      <div class="col-md-6 px-md-0">
-        <div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
-          <div class="d-flex flex-column justify-content-between h-100">
-            <p class="text-uppercase">Social</p>
-            <div>
-              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.linkedin.com/in/mohamed-tamer-562921231/">Linkedin<i class="ph ph-arrow-up-right"></i></a>
-              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.facebook.com/mohammed.tamer.155813">Facebook<i class="ph ph-arrow-up-right"></i></a>
-              <a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.instagram.com/mohammed_tamer06/">Instagram<i class="ph ph-arrow-up-right"></i></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="copyright d-flex justify-content-center">
-      <p class="text-center">© <span id="year"></span> Mohamed Tamer. All Rights Reserved.</p>
-    </div>
-  </div>
+<a class="fade_up_anim h4 fw-semibold mx-auto d-block mb-60 text-white text-center" href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
+<div class="pb-120 d-flex justify-content-center">
+<a class="connect" href="contact-me.html">
+<span class="fs-4 fw-semibold z-3">Connect Me</span>
+<i class="ph ph-arrow-up-right-bold fs-5 z-3"></i>
+<div class="ball"></div>
+</a>
+</div>
+<div class="row">
+<div class="col-md-6 px-md-0">
+<div class="footer-box border-start-0 border-bottom-0 apear-down">
+<p class="text-uppercase">phone</p>
+<a href="tel:+201010692070">+201 010 692 070</a>
+</div>
+<div class="footer-box border-start-0 border-bottom-0 apear-down">
+<p class="text-uppercase">email</p>
+<a href="mailto:mohammed.tamer06@gmail.com">mohammed.tamer06@gmail.com</a>
+</div>
+</div>
+<div class="col-md-6 px-md-0">
+<div class="footer-box border-start-0 border-end-0 h-100 border-bottom-0 apear-down">
+<div class="d-flex flex-column justify-content-between h-100">
+<p class="text-uppercase">Social</p>
+<div>
+<a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.linkedin.com/in/mohamed-tamer-562921231/" rel="noopener noreferrer">Linkedin<i class="ph ph-arrow-up-right"></i></a>
+<a class="d-flex align-items-center gap-1 justify-content-end" href="https://www.facebook.com/mohammed.tamer.155813">Facebook<i class="ph ph-arrow-up-right"></i></a>
+<a class="d-flex align-items-center gap-1 justify-content-end" href="https://github.com/MohamedO6">GitHub <i class="ph ph-arrow-up-right"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="copyright d-flex justify-content-center">
+<p class="text-center">© <span id="year"></span> Mohamed Tamer. All Rights Reserved.</p>
+</div>
+</div>
 </footer>
-
-
-    </main>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-  <script defer src="assets/js/app.js"></script></body>
+</main>
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+<script defer="" src="assets/js/app.js"></script><script defer="True" src="assets/js/content.js"></script></body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

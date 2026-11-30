@@ -42771,10 +42771,10 @@ new (glightbox_min_default())({
 });
 
 // service img
-const serviceItems = document.querySelectorAll(".service");
+const serviceItems = document.querySelectorAll(".service[data-img]");
 const serviceImg = document.querySelector(".service-img");
 
-serviceItems.forEach((service) => {
+if (serviceImg) serviceItems.forEach((service) => {
   // On hover, change the image
   service.addEventListener("mouseenter", () => {
     const imgSrc = `./assets/images/${service.getAttribute("data-img")}.png`;
